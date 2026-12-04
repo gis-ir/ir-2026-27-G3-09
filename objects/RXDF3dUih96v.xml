@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <object id="RXDF3dUih96v" classes="use-case-step use-case-action actor-action actor-system-action actor-system-step" acceptedChildren="use-case-exception" acceptedParents="use-case conditional-branch">
   <properties>
-    <stringProperty name=":Proteus-name" category="general"><![CDATA[Paso 3: Carga de mercancía]]></stringProperty>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[Paso 4: Carga de mercancía]]></stringProperty>
     <markdownProperty name="condition" category="general" tooltip="step-condition"><![CDATA[]]></markdownProperty>
     <traceProperty name="actor" category="general" acceptedTargets="system-actor" traceType=":Proteus-dependency" maxTargetsNumber="1">
       <trace target="hAciZ5k6mbMd" traceType=":Proteus-dependency"/>

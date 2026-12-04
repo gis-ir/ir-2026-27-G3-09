@@ -36,7 +36,7 @@ left to right direction
 
 actor "\nCliente Externo" as CLI
 actor "\nGestor de Admin.\ny Tráfico" as GAT
-actor "\nTécnico Frigorista\n(Equipo de Soporte)" as TEC
+actor "\nTécnico Frigorista" as TEC
 actor "\nRepartidor\n(Apoyo logístico)" as REP
 
 rectangle "Sistema de Gestión y Mantenimiento de Arcones" {

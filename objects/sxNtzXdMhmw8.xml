@@ -11,11 +11,19 @@
     <stringProperty name="version" category="general"><![CDATA[1.0]]></stringProperty>
     <traceProperty name="authors" category="general" acceptedTargets="stakeholder" traceType=":Proteus-author"/>
     <traceProperty name="sources" category="general" acceptedTargets="stakeholder" traceType=":Proteus-information-source"/>
-    <traceProperty name="participates-in" category="detail" acceptedTargets="business-process" traceType=":Proteus-dependency"/>
-    <markdownProperty name="description" category="detail"><![CDATA[-          Rol: Actor externo y receptor final de los servicios. 
+    <traceProperty name="participates-in" category="detail" acceptedTargets="business-process" traceType=":Proteus-dependency">
+      <trace target="hnriTWaEjPfj" traceType=":Proteus-dependency"/>
+      <trace target="qEGpstYWC2tk" traceType=":Proteus-dependency"/>
+      <trace target="LfWA2wKg466e" traceType=":Proteus-dependency"/>
+      <trace target="EC4EGFuw8g8R" traceType=":Proteus-dependency"/>
+      <trace target="p7PortalWeb1" traceType=":Proteus-dependency"/>
+    </traceProperty>
+    <markdownProperty name="description" category="detail"><![CDATA[-          Rol: Actor externo, solicitante de productos y receptor final del servicio de distribución de hielo.
 
--          Responsabilidades: Aunque no interactúa directamente con la operativa del sistema, su experiencia cambia sustancialmente. Recibirá entregas más precisas, comprobantes digitales (o impresos en mano, tal y como hace el sistema actual) y se someterá a un control automatizado de tarifas de hielo en función de si tiene asignado o no un arcón propiedad de Hielos Mairena. ]]></markdownProperty>
-    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement" traceType=":Proteus-dependency"/>
+-          Responsabilidades: Interactúa directamente con la plataforma a través del Portal Web de Clientes para tramitar pedidos ordinarios y urgentes en régimen de autoservicio 24/7, consultar tarifas personalizadas según su contrato de arcón, hacer seguimiento de sus pedidos, descargar albaranes y facturas, y notificar incidencias o averías en el arcón congelador cedido. Asimismo, puede seguir cursando pedidos por los canales tradicionales, recibe entregas más precisas con comprobantes digitales o impresos en mano y cuenta con control automatizado de tarifas en función de la cesión de arcón.]]></markdownProperty>
+    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement" traceType=":Proteus-dependency">
+      <trace target="fGaab9rhtkMw" traceType=":Proteus-dependency"/>
+    </traceProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
   <children/>
