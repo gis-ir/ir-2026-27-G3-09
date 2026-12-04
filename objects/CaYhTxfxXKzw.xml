@@ -18,8 +18,10 @@
     <enumProperty name="stability" category="priority" tooltip="stability" choices="tbd low medium high">tbd</enumProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement" traceType=":Proteus-dependency">
       <trace target="PyCq8HPp8Eq5" traceType=":Proteus-dependency"/>
+      <trace target="actn-tobe-operario" traceType=":Proteus-dependency"/>
       <trace target="hcth8Fqv6733" traceType=":Proteus-dependency"/>
       <trace target="TkLngkc5ZBfz" traceType=":Proteus-dependency"/>
+      <trace target="actn-tobe-frigorista" traceType=":Proteus-dependency"/>
       <trace target="hsGenQoMTF3j" traceType=":Proteus-dependency"/>
       <trace target="stLxjEexRzWr" traceType=":Proteus-dependency"/>
       <trace target="67xzDoXEHVMj" traceType=":Proteus-dependency"/>

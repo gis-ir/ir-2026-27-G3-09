@@ -35,9 +35,9 @@ skinparam rectangle {
 left to right direction
 
 actor "\nGestor de Admin.\ny Tráfico" as Gestor
+actor "\nOperario de Fábrica\ny Almacén" as Operario
 actor "\nRepartidor" as Repartidor
 actor "\nCliente Externo" as Cliente
-actor "\nImpresora Bluetooth\n(Sistema externo)" as Impresora #D3F9D8
 
 rectangle "Sistema de Planificación y Distribución Habitual" {
   usecase "① Publicar planificación\ndiaria de rutas" as UC_PLAN
@@ -57,15 +57,14 @@ rectangle "Sistema de Planificación y Distribución Habitual" {
 }
 
 Gestor --> UC_PLAN : ① valida y publica\nhoja de ruta
-Repartidor --> UC_RUTA : ② consulta ruta\n③ carga camión\n⑦ retorna a sede
+Operario --> UC_CARGA : ③ prepara palés y\nregistra salida de lotes
+Repartidor --> UC_RUTA : ② consulta ruta\n④ carga camión\n⑧ retorna a sede
 Repartidor --> UC_ENTREGA : ④ descarga hielo\ny registra cobro
 Cliente --> UC_ENTREGA : ④ recibe mercancía,\nfirma y paga
-Impresora --> UC_TICKET : ⑤ imprime doble\nticket físico (ESC/POS)
 
 legend right
   |<#FFE3E3>| Actor |
   |<#E7F5FF>| Caso de uso |
-  |<#D3F9D8>| Sistema / dispositivo externo |
   | <<include>> | Subflujo obligatorio / reutilizable |
   | <<extend>>  | Escenario alternativo |
 endlegend

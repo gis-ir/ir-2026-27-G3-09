@@ -3,7 +3,7 @@
   <properties>
     <codeProperty name=":Proteus-code" category="general" inmutable="true">
       <prefix><![CDATA[ACT-]]></prefix>
-      <number>004</number>
+      <number>005</number>
       <suffix><![CDATA[]]></suffix>
     </codeProperty>
     <stringProperty name=":Proteus-name" category="general"><![CDATA[Cliente Externo]]></stringProperty>
@@ -13,9 +13,7 @@
     <traceProperty name="sources" category="general" acceptedTargets="stakeholder" traceType=":Proteus-information-source"/>
     <traceProperty name="inherits-from" category="detail" acceptedTargets="system-actor" traceType=":Proteus-dependency"/>
         <traceProperty name="participates-in" category="detail" acceptedTargets="use-case" traceType=":Proteus-dependency">
-      <trace target="7zSbywsjbyTA" traceType=":Proteus-dependency"/>
       <trace target="BAEH4aabuxeF" traceType=":Proteus-dependency"/>
-      <trace target="1kiL0W9KDo90" traceType=":Proteus-dependency"/>
       <trace target="d02l8tG0M86F" traceType=":Proteus-dependency"/>
       <trace target="cu007-web-order" traceType=":Proteus-dependency"/>
     </traceProperty>

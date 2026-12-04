@@ -35,10 +35,9 @@ skinparam rectangle {
 
 left to right direction
 
-actor "\nCliente" as CLI
+actor "\nCliente Externo" as CLI
 actor "\nRepartidor\n(el mejor de N)" as REP
 actor "\nGestor de Admin.\ny Tráfico" as GAT
-actor "\nServicio GPS" as GPS #D3F9D8
 
 rectangle "Sistema de Gestión de Rutas y Entregas" {
 
@@ -53,7 +52,6 @@ rectangle "Sistema de Gestión de Rutas y Entregas" {
 ' --- Asociaciones actor ↔ CU (con lo que ocurre en cada interacción) ---
 CLI --> UC_SOLI
 REP --> UC_MAIN : ④⑤ selecciona al mejor\nposicionado y notifica\n⑥⑦ entrega, cobra y confirma
-GPS --> UC_ESTADO
 
 ' --- Gestor: bajado para reducir ancho total del diagrama ---
 UC_MAIN -down-> GAT : ⑧ cierra la orden\ne informa (panel web)
@@ -70,7 +68,6 @@ UC_NOT  ..> UC_RECH : <<include>>
 legend right
   |<#FFE3E3>| Actor |
   |<#E7F5FF>| Caso de uso |
-  |<#D3F9D8>| Sistema externo |
   | <<include>> | Subflujo obligatorio / reutilizable |
   | <<extend>>  | Escenario alternativo |
 endlegend
