@@ -1,0 +1,45 @@
+sequenceDiagram
+    actor Cliente as Cliente
+    participant Portal as Portal de Clientes
+    actor Gestor as Gestor Administrador
+    participant PanelAdmin as Panel Web (Admin)
+    participant Sistema as Sistema Central
+    participant App as App Repartidor Móvil
+    actor Repartidor as Repartidor
+
+    alt Pedido urgente desde portal de clientes
+        Cliente->>Portal: Envía pedido urgente
+        Portal->>Sistema: Registra pedido urgente y solicita rebalanceo
+        Sistema-->>Portal: Envía comprobante y seguimiento
+        Sistema-->>PanelAdmin: Notifica nuevo pedido urgente
+    else Pedido urgente a oficina
+        Cliente->>Gestor: Solicita pedido urgente (Teléfono)
+        Gestor->>PanelAdmin: Registra pedido urgente y solicita rebalanceo
+        PanelAdmin->>Sistema: Solicita asignación urgente en ruta
+    end
+
+    Sistema->>Sistema: Consulta GPS, stock a bordo y viabilidad de flota
+
+    alt Existe repartidor disponible en ruta
+        Sistema->>Sistema: Selecciona repartidor óptimo con menor desvío
+        Sistema-->>App: Envía parada urgente y ruta recalculada
+        Repartidor->>App: Acepta desvío urgente
+        App->>Sistema: Confirma aceptación de rebalanceo
+        Sistema->>Sistema: Inserta parada prioritaria y actualiza itinerario
+        Sistema-->>App: Actualiza navegación hacia el cliente
+        Repartidor->>Cliente: Entrega pedido urgente
+        Cliente-->>Repartidor: Firma conformidad de recepción
+        Repartidor->>App: Registra entrega y cobro con tarifa ordinaria
+        App->>Sistema: Envía entrega urgente y forma de pago
+        Sistema-->>App: Confirma entrega y genera ticket
+        Repartidor-->>Cliente: Entrega ticket por duplicado
+        Sistema-->>PanelAdmin: Notifica cierre de entrega urgente
+        Sistema-->>Portal: Actualiza estado a entregado y albarán
+        Sistema-->>App: Restaura navegación de ruta habitual
+    else Sin capacidad en flota o fuera de ventana horaria
+        Sistema-->>PanelAdmin: Alerta imposibilidad de rebalanceo
+        Gestor->>PanelAdmin: Asigna vehículo de refuerzo
+        PanelAdmin->>Sistema: Solicita ruta de refuerzo urgente
+        Sistema->>Sistema: Crea ruta de refuerzo
+        Sistema-->>PanelAdmin: Confirma envío de vehículo de refuerzo
+    end

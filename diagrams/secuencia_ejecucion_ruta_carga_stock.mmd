@@ -1,0 +1,38 @@
+sequenceDiagram
+    actor Repartidor as Repartidor
+    participant App as App Repartidor Móvil
+    participant Sistema as Sistema Central
+    actor Cliente as Cliente
+    participant PanelAdmin as Panel Web (Admin)
+    actor Gestor as Gestor Administrador
+
+    Repartidor->>App: Inicia recorrido e indica kilometraje inicial
+    App->>Sistema: Solicita inicio de ruta
+    Sistema->>Sistema: Marca vehículo en ruta y optimiza orden de paradas
+    Sistema-->>App: Confirma ruta iniciada
+
+    loop Para cada parada asignada
+        Repartidor->>App: Abre siguiente parada
+        App->>Sistema: Activa parada en curso
+
+        alt Cliente disponible en el local
+            Repartidor->>Cliente: Entrega sacos de hielo
+            Cliente-->>Repartidor: Firma conformidad de recepción
+            Repartidor->>App: Registra entrega, firma y cobro
+            App->>Sistema: Confirma entrega y forma de pago
+            Sistema-->>App: Confirma entrega y genera ticket
+            Repartidor-->>Cliente: Entrega ticket por duplicado
+        else Cliente ausente o local cerrado
+            Repartidor->>App: Notifica parada fallida y motivo
+            App->>Sistema: Registra incidencia en parada
+            Sistema->>Sistema: Marca parada fallida y reprograma al final
+            Sistema-->>App: Confirma parada reprogramada
+        end
+    end
+
+    Repartidor->>App: Finaliza ruta e indica kilometraje final
+    App->>Sistema: Registra finalización de ruta
+    Sistema->>Sistema: Marca ruta completada y genera resumen
+    Sistema-->>App: Muestra resumen de ruta completada
+    Sistema-->>PanelAdmin: Notifica finalización de ruta
+    PanelAdmin-->>Gestor: Muestra resumen del servicio

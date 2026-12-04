@@ -1,0 +1,39 @@
+sequenceDiagram
+    actor Repartidor as Repartidor
+    participant App as App Repartidor Móvil
+    participant Sistema as Sistema Central
+    participant PanelMecanico as Panel Web (Mecánico)
+    actor Mecanico as Mecánico de Flota
+    participant PanelAdmin as Panel Web (Admin)
+    actor Gestor as Gestor Administrador
+
+    Repartidor->>App: Selecciona notificar avería de vehículo
+    App-->>Repartidor: Solicita tipo de avería y descripción
+    Repartidor->>App: Indica avería mecánica o de frío y confirma
+    App->>Sistema: Envía aviso con coordenadas GPS del vehículo
+    Sistema->>Sistema: Registra incidencia vinculada al camión y ruta
+    Sistema-->>PanelMecanico: Envía alerta con ubicación y tipo de avería
+    Mecanico->>PanelMecanico: Acepta asistencia y diagnostica avería
+    PanelMecanico->>Sistema: Actualiza incidencia a en revisión
+
+    alt Reparable in situ
+        Mecanico->>PanelMecanico: Registra reparación in situ y tiempo estimado
+        PanelMecanico->>Sistema: Confirma reparación en ruta
+        Sistema-->>App: Informa reparación in situ y hora de llegada
+        Mecanico->>PanelMecanico: Confirma reparación completada
+        PanelMecanico->>Sistema: Marca vehículo operativo
+    else Requiere camión de sustitución
+        Mecanico->>PanelMecanico: Solicita camión de sustitución
+        PanelMecanico->>Sistema: Registra necesidad de vehículo relevo
+        Sistema-->>PanelAdmin: Notifica solicitud de camión de sustitución
+        Gestor->>PanelAdmin: Asigna vehículo relevo, repartidor y punto de trasvase
+        PanelAdmin->>Sistema: Registra asignación de sustitución y hora estimada
+        Sistema-->>App: Informa vehículo de sustitución y tiempo estimado
+        Repartidor->>App: Confirma trasvase de carga y continuación de ruta
+        App->>Sistema: Actualiza vehículo activo de la ruta
+    end
+
+    Mecanico->>PanelMecanico: Cierra incidencia como resuelta
+    PanelMecanico->>Sistema: Registra cierre de incidencia
+    Sistema-->>PanelAdmin: Notifica incidencia resuelta
+    Sistema-->>App: Confirma cierre de incidencia

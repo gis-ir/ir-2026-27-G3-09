@@ -1,0 +1,27 @@
+sequenceDiagram
+    actor Repartidor as Repartidor
+    participant App as App Repartidor Móvil
+    participant Sistema as Sistema Central
+    participant PanelAdmin as Panel Web (Admin)
+    actor Gestor as Gestor Administrador
+
+    Repartidor->>App: Solicita cierre de caja de la ruta
+    App->>Sistema: Solicita balance de entregas y cobros
+    Sistema->>Sistema: Calcula totales esperados y stock sobrante teórico
+    Sistema-->>App: Muestra resumen esperado de jornada
+    Repartidor->>App: Introduce efectivo contado y stock sobrante
+    App->>Sistema: Envía recuento de liquidación
+    Sistema->>Sistema: Compara recuento y calcula diferencias
+
+    opt Existe descuadre de efectivo o stock
+        Sistema-->>App: Solicita justificación del descuadre
+        Repartidor->>App: Introduce motivo del descuadre
+        App->>Sistema: Registra justificación del descuadre
+    end
+
+    Repartidor->>App: Confirma liquidación y bloquea jornada
+    App->>Sistema: Envía cierre para validación
+    Sistema-->>PanelAdmin: Notifica liquidación pendiente de validar
+    Gestor->>PanelAdmin: Revisa liquidación y valida cierre
+    PanelAdmin->>Sistema: Registra cierre validado
+    Sistema-->>App: Confirma cierre validado
