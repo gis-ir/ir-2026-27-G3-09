@@ -6,7 +6,7 @@
     <stringProperty name="version" category="general"><![CDATA[1.0]]></stringProperty>
     <traceProperty name="authors" category="general" acceptedTargets="stakeholder" traceType=":Proteus-author"/>
     <traceProperty name="sources" category="general" acceptedTargets="stakeholder" traceType=":Proteus-information-source"/>
-    <markdownProperty name="text" category="detail"><![CDATA[Este apartado describe, mediante diagramas de secuencia, cómo interactúan los usuarios y los componentes del sistema en dos procesos relevantes para la gestión de los congeladores cedidos a clientes: su asignación y seguimiento del consumo, y la atención de las averías. Los diagramas muestran el orden de los mensajes, las decisiones que condicionan cada flujo y los cambios de estado que permiten mantener la trazabilidad del equipo y de las actuaciones realizadas.]]></markdownProperty>
+    <markdownProperty name="text" category="detail"><![CDATA[Este apartado describe, mediante diagramas de secuencia, la cesión y el control periódico de arcones, la atención de averías, el registro de pedidos, la planificación de rutas y la carga inicial del repartidor. Los diagramas muestran las interacciones entre clientes, personal de fábrica, gestores, frigoristas y componentes del sistema, así como las decisiones y cambios de estado necesarios para mantener la trazabilidad de cada proceso.]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency"/>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
