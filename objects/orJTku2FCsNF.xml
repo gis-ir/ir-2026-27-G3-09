@@ -11,5 +11,6 @@
     <child id="act-system-frigorista"/>
     <child id="lkCmBWqMUmhG"/>
     <child id="act006-factory-warehouse"/>
+    <child id="act007-central-system"/>
   </children>
 </object>
