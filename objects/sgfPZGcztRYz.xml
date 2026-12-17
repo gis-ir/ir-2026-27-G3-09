@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="sgfPZGcztRYz" classes="traceable-object paragraph" acceptedChildren=":Proteus-none" acceptedParents=":Proteus-document section" selectedCategory="detail">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[Descripción — SRV-002 Servicio de pedidos y catálogo (IOrderService)]]></stringProperty>
+    <dateProperty name=":Proteus-date" category="general">2026-12-17</dateProperty>
+    <stringProperty name="version" category="general"><![CDATA[1.0]]></stringProperty>
+    <traceProperty name="authors" category="general" acceptedTargets="stakeholder" traceType=":Proteus-author"/>
+    <traceProperty name="sources" category="general" acceptedTargets="stakeholder" traceType=":Proteus-information-source"/>
+    <markdownProperty name="text" category="detail"><![CDATA[**Descripción:** Gestiona el registro de pedidos de hielo procedentes del Portal Web de Clientes y de la oficina, el cálculo de su importe y la consulta de su estado.
+
+**Subsistema:** SUBS-005 Portal de pedidos y clientes. **Consumidores:** Portal Web de Clientes y Panel Web Centralizado.
+
+**Operaciones:**
+
+- `getCatalog(customerId): List<IceType>` — Devuelve los tipos de hielo disponibles con el precio que corresponde al cliente, aplicando la tarifa especial si tiene un arcón cedido (REGN-007) y los descuentos por volumen (REGN-008).
+- `calculateOrderAmount(customerId, lines): Float` — Calcula el importe total de un pedido a partir de sus líneas, sin registrarlo (RQF-004).
+- `placeOrder(customerId, lines, isUrgent, paymentMethod): Order` — Registra un pedido ordinario o urgente con su forma de pago. Si es urgente, se pasa automáticamente al servicio SRV-004 para estudiar su asignación (CU-007, CU-002).
+- `getOrders(filter): List<Order>` — Lista los pedidos según estado, prioridad, cliente o fechas. Un cliente solo obtiene sus propios pedidos.
+- `getOrderTracking(orderId): OrderTracking` — Devuelve el estado actual del pedido, la ruta asignada y la hora estimada de entrega.
+
+**Requisitos relacionados:** CU-007, CU-002, RQF-004, REGN-007, REGN-008.]]></markdownProperty>
+    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency">
+      <trace target="sub005-portal-pedidos" traceType=":Proteus-dependency"/>
+      <trace target="HbCNDfTdE25T" traceType=":Proteus-dependency"/>
+      <trace target="U7gR46JRQWTD" traceType=":Proteus-dependency"/>
+      <trace target="eM5C8YRdzi46" traceType=":Proteus-dependency"/>
+      <trace target="cu007-web-order" traceType=":Proteus-dependency"/>
+      <trace target="BAEH4aabuxeF" traceType=":Proteus-dependency"/>
+    </traceProperty>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children/>
+</object>

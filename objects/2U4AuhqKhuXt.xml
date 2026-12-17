@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="2U4AuhqKhuXt" classes="traceable-object paragraph" acceptedChildren=":Proteus-none" acceptedParents=":Proteus-document section" selectedCategory="detail">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[Descripción — SRV-004 Servicio de seguimiento de flota y pedidos urgentes (IFleetService)]]></stringProperty>
+    <dateProperty name=":Proteus-date" category="general">2026-12-17</dateProperty>
+    <stringProperty name="version" category="general"><![CDATA[1.0]]></stringProperty>
+    <traceProperty name="authors" category="general" acceptedTargets="stakeholder" traceType=":Proteus-author"/>
+    <traceProperty name="sources" category="general" acceptedTargets="stakeholder" traceType=":Proteus-information-source"/>
+    <markdownProperty name="text" category="detail"><![CDATA[**Descripción:** Recibe la posición GPS de los camiones, ofrece su ubicación en tiempo real y da soporte al rebalanceo dinámico de rutas ante pedidos urgentes.
+
+**Subsistema:** SUBS-002 Gestión logística, distribución e incidencias. **Consumidores:** App del Repartidor (envío de posiciones) y Panel Web Centralizado.
+
+**Operaciones:**
+
+- `sendPosition(vehicleId, coords, timestamp): void` — Envía periódicamente la posición del vehículo, obtenida del servicio de localización del dispositivo (SC-001) (RQG-018, REST-004).
+- `getVehicleLocations(): List<VehicleLocation>` — Devuelve la última posición conocida de cada vehículo activo junto con su carga restante y el progreso de su ruta (RQF-009).
+- `evaluateUrgentOrder(orderId): List<RouteCandidate>` — Evalúa la viabilidad de un pedido urgente y devuelve las rutas candidatas ordenadas según proximidad, stock a bordo y prioridad del cliente (RQF-006, REGN-011, REGN-012).
+- `assignUrgentStop(orderId, routeId): RouteStop` — Inserta la parada urgente en la ruta elegida, recalcula el orden de las paradas y avisa al repartidor mediante una notificación *push* (SC-004) (RQF-007).
+- `closeUrgentOrder(orderId): void` — Informa a la oficina del cierre de la orden urgente una vez entregada (RQF-008).
+
+**Requisitos relacionados:** CU-002, RQF-006, RQF-007, RQF-008, RQF-009, RQG-018, REST-004.]]></markdownProperty>
+    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency">
+      <trace target="WjVcy4gWYGej" traceType=":Proteus-dependency"/>
+      <trace target="7gmxntVGX7Jd" traceType=":Proteus-dependency"/>
+      <trace target="HAiKqdCR8bQL" traceType=":Proteus-dependency"/>
+      <trace target="ZHNpjGNmrbud" traceType=":Proteus-dependency"/>
+      <trace target="3hBWV4KnthD5" traceType=":Proteus-dependency"/>
+      <trace target="xMyQjomPdxNQ" traceType=":Proteus-dependency"/>
+      <trace target="aktkaQegAeWm" traceType=":Proteus-dependency"/>
+      <trace target="pc8cxr3oi7pp" traceType=":Proteus-dependency"/>
+      <trace target="LwzK37TbhKjm" traceType=":Proteus-dependency"/>
+      <trace target="BAEH4aabuxeF" traceType=":Proteus-dependency"/>
+    </traceProperty>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children/>
+</object>
