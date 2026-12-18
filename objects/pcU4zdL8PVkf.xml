@@ -8,8 +8,9 @@
     <traceProperty name="sources" category="general" acceptedTargets="stakeholder" traceType=":Proteus-information-source"/>
     <markdownProperty name="text" category="detail"><![CDATA[Las matrices continúan la numeración de las del ERS (MTZ-001 a MTZ-005):
 
-- MTZ-006: modelo de clases y requisitos de información y reglas de negocio.
+- MTZ-006: modelo de clases y requisitos de información.
 - MTZ-007: diagramas de secuencia y esquemas de la interfaz y casos de uso.
+- MTZ-008: modelo de clases y reglas de negocio.
 
 Se completan con tres tablas: los requisitos funcionales que concreta cada diagrama de secuencia, la relación de la arquitectura lógica con los subsistemas y requisitos de integración del ERS, y los datos de los requisitos de información que no tienen reflejo en el modelo de clases.]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency"/>
