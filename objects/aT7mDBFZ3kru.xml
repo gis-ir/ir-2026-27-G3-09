@@ -8,7 +8,7 @@
     <traceProperty name="sources" category="general" acceptedTargets="stakeholder" traceType=":Proteus-information-source"/>
     <markdownProperty name="text" category="detail"><![CDATA[*Notas*
 
-1. La restricción CON-003 (alerta de consumo bajo) y la figura 6 se basan en un consumo mínimo mensual acordado que el ERS no recoge como dato ni como regla: RQG-014 y RQF-017 solo hablan de «bajo consumo». Por eso CON-003 no tiene requisito de origen en MTZ-006.
+1. La figura 6 no corresponde a ningún caso de uso; se justifica por RQG-014, RQF-017 y REGN-014.
 2. La figura 8 cubre también el registro de pedidos ordinarios desde la oficina, que no forma parte de ningún caso de uso; se justifica por RQG-003.
 3. Los esquemas de inicio del panel web y de albaranes y facturas del portal no realizan ningún caso de uso. El primero es una vista resumen; el segundo se justifica por RQG-016 y RQF-021.]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency"/>
