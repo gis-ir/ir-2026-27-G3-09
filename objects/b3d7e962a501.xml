@@ -10,7 +10,9 @@
     <urlProperty name="url" category="detail"><![CDATA[]]></urlProperty>
     <integerProperty name="width" category="detail" tooltip="width-info">80</integerProperty>
     <markdownProperty name="description" category="detail"><![CDATA[Envío de la liquidación de la jornada, cálculo de diferencias y validación del cierre por el gestor.]]></markdownProperty>
-    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency"/>
+    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency">
+      <trace target="Qjc6Fn9Ou9uC" traceType=":Proteus-dependency"/>
+    </traceProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
   <children/>

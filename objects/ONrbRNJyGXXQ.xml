@@ -14,6 +14,9 @@
     <markdownProperty name="description" category="detail"><![CDATA[Este enumerado representa a las formas de pago de un pedido.]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency">
       <trace target="YL9Uxq3QcmDT" traceType=":Proteus-dependency"/>
+      <trace target="jBaXAsCXzAch" traceType=":Proteus-dependency"/>
+      <trace target="CAmhxb7ruCkN" traceType=":Proteus-dependency"/>
+      <trace target="3bSRmvoYaqBK" traceType=":Proteus-dependency"/>
     </traceProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>

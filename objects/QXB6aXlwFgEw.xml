@@ -12,11 +12,12 @@
     <traceProperty name="authors" category="general" acceptedTargets="stakeholder" traceType=":Proteus-author"/>
     <traceProperty name="sources" category="general" acceptedTargets="stakeholder" traceType=":Proteus-information-source"/>
     <booleanProperty name="is-abstract" category="detail" tooltip="is-abstract">false</booleanProperty>
-    <traceProperty name="superclass" category="detail" acceptedTargets="entity-class" maxTargetsNumber="1" traceType=":Proteus-dependency"/>
+    <traceProperty name="superclass" category="detail" acceptedTargets="entity-class" traceType=":Proteus-dependency" maxTargetsNumber="1"/>
     <markdownProperty name="description" category="detail"><![CDATA[Esta clase entidad representa a un tipo de hielo (cubito tradicional, picado o de cóctel) y su tarifa general.]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency">
       <trace target="jxhEHv57agKY" traceType=":Proteus-dependency"/>
       <trace target="3DhzkGdppDwH" traceType=":Proteus-dependency"/>
+      <trace target="U7gR46JRQWTD" traceType=":Proteus-dependency"/>
     </traceProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>

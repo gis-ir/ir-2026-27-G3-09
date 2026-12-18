@@ -15,6 +15,7 @@
     <markdownProperty name="description" category="detail"><![CDATA[Esta asociación representa a los pedidos que se entregan en cada parada.]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency">
       <trace target="xZusiAN53eQa" traceType=":Proteus-dependency"/>
+      <trace target="YL9Uxq3QcmDT" traceType=":Proteus-dependency"/>
     </traceProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>

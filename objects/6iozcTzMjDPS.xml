@@ -4,5 +4,19 @@
     <stringProperty name=":Proteus-name" category="general"><![CDATA[Información sobre trazabilidad]]></stringProperty>
     <markdownProperty name="comments" category="general"><![CDATA[]]></markdownProperty>
   </properties>
-  <children/>
+  <children>
+    <child id="pxnXkWYnFd55"/>
+    <child id="pcU4zdL8PVkf"/>
+    <child id="Y8h22tx3Btis"/>
+    <child id="9g4BbyyVGhxS"/>
+    <child id="zm6QaUZX5L79"/>
+    <child id="Ce5wQYX3k9hG"/>
+    <child id="GDEcRFRZbs5y"/>
+    <child id="Qro6tvF2YhN5"/>
+    <child id="iCwoERNw4WNy"/>
+    <child id="DAvCg84xzfUw"/>
+    <child id="334cBbfpYiL4"/>
+    <child id="BuzAjTrrbXiE"/>
+    <child id="aT7mDBFZ3kru"/>
+  </children>
 </object>
