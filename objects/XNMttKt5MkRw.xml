@@ -14,7 +14,7 @@
     <markdownProperty name="description" category="detail"><![CDATA[La aplicación móvil del repartidor deberá almacenar localmente de manera segura los datos de entregas, cobros e incidencias cuando el dispositivo se encuentre sin cobertura móvil o sin conexión a internet, sincronizándolos automáticamente con el sistema central en cuanto se restablezca la conexión sin que se produzca pérdida de información ni duplicación de cobros.]]></markdownProperty>
     <enumProperty name="importance" category="priority" tooltip="importance" choices="tbd critical high medium low optional">critical</enumProperty>
     <enumProperty name="urgency" category="priority" tooltip="urgency" choices="tbd high medium low">high</enumProperty>
-    <enumProperty name="status" category="priority" tooltip="status" choices="tbd draft awaiting-qa awaiting-validation validated">tbd</enumProperty>
+    <enumProperty name="status" category="priority" tooltip="status" choices="tbd draft awaiting-qa awaiting-validation validated">validated</enumProperty>
     <enumProperty name="stability" category="priority" tooltip="stability" choices="tbd low medium high">high</enumProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement" traceType=":Proteus-dependency">
       <trace target="ptoz5CebMGRy" traceType=":Proteus-dependency" />

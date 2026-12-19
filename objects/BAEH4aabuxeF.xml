@@ -16,7 +16,7 @@
     <markdownProperty name="postcondition" category="pre-post"><![CDATA[El pedido urgente ha sido asignado a un Repartidor viable y su ruta ha sido actualizada. La entrega urgente ha quedado registrada en el sistema, al igual que su cobro, y el Gestor de Administración y Tráfico ha recibido la confirmación del cierre de la orden.]]></markdownProperty>
     <enumProperty name="importance" category="priority" tooltip="importance" choices="tbd critical high medium low optional">high</enumProperty>
     <enumProperty name="urgency" category="priority" tooltip="urgency" choices="tbd high medium low">medium</enumProperty>
-    <enumProperty name="status" category="priority" tooltip="status" choices="tbd draft awaiting-qa awaiting-validation validated">draft</enumProperty>
+    <enumProperty name="status" category="priority" tooltip="status" choices="tbd draft awaiting-qa awaiting-validation validated">validated</enumProperty>
     <enumProperty name="stability" category="priority" tooltip="stability" choices="tbd low medium high">tbd</enumProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement" traceType=":Proteus-dependency">
       <trace target="qEGpstYWC2tk" traceType=":Proteus-dependency"/>
