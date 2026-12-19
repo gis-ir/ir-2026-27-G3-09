@@ -3,7 +3,7 @@
   <properties>
     <stringProperty name=":Proteus-name" category="general"><![CDATA[base_price]]></stringProperty>
     <stringProperty name="type" category="general"><![CDATA[Float]]></stringProperty>
-    <markdownProperty name="description" category="detail"><![CDATA[Precio por saco para clientes sin arcón.]]></markdownProperty>
+    <markdownProperty name="description" category="detail"><![CDATA[Precio por saco para un cliente sin arcón cedido.]]></markdownProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
   <children/>

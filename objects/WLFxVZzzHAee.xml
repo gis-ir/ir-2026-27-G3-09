@@ -2,7 +2,7 @@
 <object id="WLFxVZzzHAee" classes="specific-data" acceptedChildren=":Proteus-none" acceptedParents="information-requirement">
   <properties>
     <stringProperty name=":Proteus-name" category="general"><![CDATA[consumoMínimoMensual]]></stringProperty>
-    <markdownProperty name="description" category="general"><![CDATA[Número mínimo de sacos que el cliente se compromete a consumir cada mes mientras tiene el arcón cedido. Propuesta pendiente de confirmar con el cliente.]]></markdownProperty>
+    <markdownProperty name="description" category="general"><![CDATA[Número mínimo de sacos que el cliente se compromete a consumir cada mes mientras tiene el arcón cedido; es opcional. Propuesta pendiente de confirmar con el cliente (REGN-014).]]></markdownProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
   <children/>

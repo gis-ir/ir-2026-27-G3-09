@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="UFawfnXlgH1J" classes="specific-data" acceptedChildren=":Proteus-none" acceptedParents="information-requirement">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[modalidadDePago]]></stringProperty>
+    <markdownProperty name="description" category="general"><![CDATA[Modalidad de pago pactada con el cliente: al contado (efectivo o tarjeta en la entrega) o cuenta abierta con facturación a fin de mes (REGN-004 y REGN-009).]]></markdownProperty>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children/>
+</object>

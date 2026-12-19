@@ -14,7 +14,7 @@
     <markdownProperty name="description" category="detail"><![CDATA[Todas las transferencias de información entre las aplicaciones de los usuarios (app móvil, panel web de gestión y portal web de clientes), el servidor central y los servicios externos integrados (como la API del software contable/ERP) deberán cifrarse mediante el protocolo HTTPS/TLS 1.3, salvaguardando la confidencialidad de credenciales, datos personales de clientes, importes de facturación y ubicaciones en tiempo real frente a posibles interceptaciones.]]></markdownProperty>
     <enumProperty name="importance" category="priority" tooltip="importance" choices="tbd critical high medium low optional">critical</enumProperty>
     <enumProperty name="urgency" category="priority" tooltip="urgency" choices="tbd high medium low">high</enumProperty>
-    <enumProperty name="status" category="priority" tooltip="status" choices="tbd draft awaiting-qa awaiting-validation validated">tbd</enumProperty>
+    <enumProperty name="status" category="priority" tooltip="status" choices="tbd draft awaiting-qa awaiting-validation validated">draft</enumProperty>
     <enumProperty name="stability" category="priority" tooltip="stability" choices="tbd low medium high">high</enumProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement" traceType=":Proteus-dependency">
       <trace target="8VTeuSKFsotF" traceType=":Proteus-dependency" />
