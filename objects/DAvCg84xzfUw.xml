@@ -13,12 +13,12 @@
 | Figura 5. Cesión de arcones | CU-005 | RQF-015, RQF-016 |
 | Figura 6. Control periódico del consumo | Ninguno (ver nota 1) | RQF-017 |
 | Figura 7. Atención de averías de arcones | CU-006 | RQF-019, RQF-020 |
-| Figura 8. Registro de pedidos | CU-007 (desde el portal); CU-002 (pedido urgente) | RQF-004 |
+| Figura 8. Registro de pedidos | CU-007 (desde el portal); CU-002 (pedido urgente) | RQF-004, RQF-024 |
 | Figura 9. Planificación de rutas | CU-001; CU-002 (incorporación de urgentes) | RQF-001 |
 | Figura 10. Registro inicial del repartidor (carga) | CU-001 | RQF-002 |
 | Figura 11. Entrega, cobro y ticket | CU-001 | RQF-003, RQF-004, RQF-005 |
 | Figura 12. Cierre de caja y liquidación | CU-003 | RQF-010, RQF-011, RQF-012 |
-| Figura 13. Ejecución y seguimiento de ruta | CU-001 | RQF-003, RQF-005 |
+| Figura 13. Ejecución y seguimiento de ruta | CU-001 | RQF-003, RQF-005, RQF-023 |
 | Figura 14. Rebalanceo dinámico y entregas urgentes | CU-002 | RQF-006, RQF-007, RQF-008 |
 | Figura 15. Averías de vehículos en ruta | CU-004 | RQF-009, RQF-013, RQF-014 |
 
