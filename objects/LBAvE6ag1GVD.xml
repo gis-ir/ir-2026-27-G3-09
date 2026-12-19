@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <object id="LBAvE6ag1GVD" classes="attribute" acceptedChildren=":Proteus-none" acceptedParents="entity-class association">
   <properties>
-    <stringProperty name=":Proteus-name" category="general"><![CDATA[min_monthly_bags]]></stringProperty>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[min_monthly_sacks]]></stringProperty>
     <stringProperty name="type" category="general"><![CDATA[Integer]]></stringProperty>
-    <markdownProperty name="description" category="detail"><![CDATA[Consumo mínimo mensual acordado.]]></markdownProperty>
+    <markdownProperty name="description" category="detail"><![CDATA[Consumo mínimo mensual de sacos acordado; es opcional y es una propuesta pendiente de validar (REGN-014).]]></markdownProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
   <children/>

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="14eA0v3WayDm" classes="attribute" acceptedChildren=":Proteus-none" acceptedParents="entity-class association">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[/remaining_capacity]]></stringProperty>
+    <stringProperty name="type" category="general"><![CDATA[Integer]]></stringProperty>
+    <markdownProperty name="description" category="detail"><![CDATA[Sacos que aún caben en el vehículo (derivado de pallet_capacity, de los sacks_per_pallet de cada tipo de hielo y de los sacos que quedan por entregar).]]></markdownProperty>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children/>
+</object>
