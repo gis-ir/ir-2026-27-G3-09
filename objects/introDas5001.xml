@@ -6,7 +6,12 @@
     <stringProperty name="version" category="general"><![CDATA[1.0]]></stringProperty>
     <traceProperty name="authors" category="general" acceptedTargets="stakeholder" traceType=":Proteus-author"/>
     <traceProperty name="sources" category="general" acceptedTargets="stakeholder" traceType=":Proteus-information-source"/>
-    <markdownProperty name="text" category="detail"><![CDATA[En esta sección se detalla el diseño de la interfaz de usuario del sistema, articulado en torno a las tres aplicaciones definidas en la arquitectura: la **App del Repartidor** (móvil), el **Panel Web Centralizado** (oficina, fábrica y soporte técnico) y el **Portal Web de Clientes**. Primero se presentan los diagramas de navegación de cada aplicación y, a continuación, los esquemas de pantalla junto con la descripción detallada de sus vistas y controles.]]></markdownProperty>
+    <markdownProperty name="text" category="detail"><![CDATA[En esta sección se detalla el diseño de la interfaz de usuario del sistema, articulado en torno a las tres aplicaciones definidas en la arquitectura: la **App del Repartidor** (móvil), el **Panel Web Centralizado** (oficina, fábrica y soporte técnico) y el **Portal Web de Clientes**. Primero se presentan los diagramas de navegación de cada aplicación y, a continuación, los esquemas de pantalla junto con la descripción detallada de sus vistas y controles.
+
+Tanto los casos de uso y las interfaces iniciales como el prototipo resultante han sido validados con el cliente; las actas correspondientes (recopiladas también en el Apéndice de *Actas de reuniones* del ERS) pueden consultarse en:
+
+- **Acta de validación de casos de uso e interfaces del prototipo:** https://docs.google.com/document/d/1jZ_x3jvsLPwCundloEwWdTbHycEjzCwtcW64cROyBfQ/edit?usp=sharing
+- **Acta de validación del prototipo:** https://docs.google.com/document/d/1MHPIdd4Zd9Q0jPL6HUGRUFaqIR5TUI-DtHYf6wynbFU/edit?usp=sharing]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency"/>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>

@@ -8,6 +8,10 @@
     <traceProperty name="sources" category="general" acceptedTargets="stakeholder" traceType=":Proteus-information-source"/>
     <markdownProperty name="text" category="detail"><![CDATA[- **Acta de la primera reunión con Fran (el cliente):** Documento que recoge la información obtenida durante la reunión con Fran, representante de Hielos Mairena. Constituye una fuente de información para conocer el funcionamiento de la empresa, sus procesos de negocio, los recursos disponibles y las principales necesidades detectadas.
 
+- **Acta de validación de casos de uso e interfaces del prototipo:** Documento que recoge la sesión de validación de los casos de uso del sistema y de los esquemas de interfaz del prototipo. Se puede ver en: https://docs.google.com/document/d/1jZ_x3jvsLPwCundloEwWdTbHycEjzCwtcW64cROyBfQ/edit?usp=sharing
+
+- **Acta de validación del prototipo:** Documento que recoge el resultado de la validación del prototipo del sistema con el cliente. Se puede ver en: https://docs.google.com/document/d/1MHPIdd4Zd9Q0jPL6HUGRUFaqIR5TUI-DtHYf6wynbFU/edit?usp=sharing
+
 - **Diagramas BPMN:** Diagramas elaborados en el marco del proyecto para representar los procesos de negocio que se propone implantar. Se utilizan para describir las actividades, los actores participantes y las interacciones previstas en el nuevo modelo operativo.
 
 - **Especificación de Requisitos del Sistema:** El presente documento constituye el principal artefacto de análisis del proyecto. Reúne la información relativa al dominio del problema, la situación actual de la empresa, sus necesidades de negocio y los requisitos que se definirán para el sistema propuesto. Se irá completando y refinando a medida que avance el análisis y se validen las necesidades con la organización cliente.
