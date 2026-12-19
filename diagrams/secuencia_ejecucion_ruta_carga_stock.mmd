@@ -23,10 +23,18 @@ sequenceDiagram
             Sistema-->>App: Confirma entrega y genera ticket
             Repartidor-->>Cliente: Entrega ticket por duplicado
         else Cliente ausente o local cerrado
-            Repartidor->>App: Notifica parada fallida y motivo
-            App->>Sistema: Registra incidencia en parada
-            Sistema->>Sistema: Marca parada fallida y reprograma al final
-            Sistema-->>App: Confirma parada reprogramada
+            alt Abrirá más tarde
+                Repartidor->>App: Marca cliente cerrado y reintentar al final
+                App->>Sistema: Registra parada a reintentar
+                Sistema->>Sistema: Pasa la parada al final y recalcula el orden
+                Sistema-->>App: Confirma parada reprogramada
+            else No abre hoy
+                Repartidor->>App: Marca cliente cerrado y que no abre hoy
+                App->>Sistema: Registra parada retirada
+                Sistema->>Sistema: Saca la parada de la ruta y deja el pedido pendiente
+                Sistema-->>App: Confirma parada retirada
+                Sistema-->>PanelAdmin: Avisa de pedido para planificar otro día
+            end
         end
     end
 

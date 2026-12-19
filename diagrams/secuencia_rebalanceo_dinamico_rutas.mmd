@@ -22,6 +22,9 @@ sequenceDiagram
 
     alt Existe repartidor disponible en ruta
         Sistema->>Sistema: Selecciona repartidor óptimo con menor desvío
+        Sistema-->>PanelAdmin: Propone repartidor para el pedido urgente
+        Gestor->>PanelAdmin: Confirma o cambia el repartidor propuesto
+        PanelAdmin->>Sistema: Confirma asignación
         Sistema-->>App: Envía parada urgente y ruta recalculada
         Repartidor->>App: Acepta desvío urgente
         App->>Sistema: Confirma aceptación de rebalanceo
