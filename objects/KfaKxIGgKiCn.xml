@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="KfaKxIGgKiCn" classes="traceable-object paragraph" acceptedChildren=":Proteus-none" acceptedParents=":Proteus-document section" selectedCategory="detail">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[Descripción — SRV-008 Servicio de cierres de caja y facturación (IBillingService)]]></stringProperty>
+    <dateProperty name=":Proteus-date" category="general">2026-12-17</dateProperty>
+    <stringProperty name="version" category="general"><![CDATA[1.0]]></stringProperty>
+    <traceProperty name="authors" category="general" acceptedTargets="stakeholder" traceType=":Proteus-author"/>
+    <traceProperty name="sources" category="general" acceptedTargets="stakeholder" traceType=":Proteus-information-source"/>
+    <markdownProperty name="text" category="detail"><![CDATA[**Descripción:** Automatiza el cierre de caja diario de cada repartidor, la validación de la liquidación por la oficina, la emisión de facturas y su envío al software contable.
+
+**Subsistema:** SUBS-003 Gestión económica. **Consumidores:** App del Repartidor, Panel Web Centralizado y Portal Web de Clientes (consulta de facturas).
+
+**Operaciones:**
+
+- `calculateCashClosing(driverId, date): DigitalCashClosing` — Calcula los totales esperados de la jornada por forma de pago a partir de las entregas registradas y del stock inicial (RQF-010).
+- `submitCashCount(closingId, countedCash, remainingStock, reason): DigitalCashClosing` — Registra el efectivo contado y los sacos sobrantes. Si no coinciden con lo esperado, exige un motivo del descuadre (RQF-011).
+- `validateSettlement(closingId): void` — El gestor valida la liquidación y se bloquea la jornada (RQF-012, REGN-010). Tras validarla, los datos se envían al ERP (SC-003).
+- `issueMonthlyInvoice(customerId, month): Invoice` — Emite la factura mensual de un cliente con cuenta abierta (RQF-021, REGN-009). El registro de facturación se envía a la AEAT mediante SC-006 (REST-006).
+- `getInvoices(customerId, from, to): List<Invoice>` — Consulta los albaranes y facturas de un cliente en un periodo.
+- `syncWithERP(from, to): SyncResult` — Fuerza el envío al software contable de los cierres y facturas pendientes de un periodo (RQG-020).
+
+**Requisitos relacionados:** CU-003, RQF-010, RQF-011, RQF-012, RQF-021, REGN-009, REGN-010, RQG-020, REST-006.]]></markdownProperty>
+    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency">
+      <trace target="JcYsoLCtFj3B" traceType=":Proteus-dependency"/>
+      <trace target="qnbvxAuZ3sQL" traceType=":Proteus-dependency"/>
+      <trace target="nhpKNt7yZXB2" traceType=":Proteus-dependency"/>
+      <trace target="dcCjQekBkwGc" traceType=":Proteus-dependency"/>
+      <trace target="EYdETMVsQUsP" traceType=":Proteus-dependency"/>
+      <trace target="Vo8qGsrAfMv7" traceType=":Proteus-dependency"/>
+      <trace target="3bSRmvoYaqBK" traceType=":Proteus-dependency"/>
+      <trace target="maMLnd7af6uE" traceType=":Proteus-dependency"/>
+      <trace target="HhSWx2f68Hya" traceType=":Proteus-dependency"/>
+      <trace target="Qjc6Fn9Ou9uC" traceType=":Proteus-dependency"/>
+    </traceProperty>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children/>
+</object>
