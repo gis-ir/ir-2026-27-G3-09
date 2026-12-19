@@ -18,7 +18,7 @@
 | Subsistema económico | SUBS-003 |
 | Subsistema de arcones | SUBS-004 |
 | Subsistema de pedidos | SUBS-005 |
-| Capa de persistencia | RQI-001 a RQI-015, RQNF-003 |
+| Capa de persistencia | RQI-001 a RQI-014, RQNF-003 |
 | Integración con impresoras térmicas | RQG-017, RQNF-015, REST-002 |
 | Servicios de geolocalización (GPS) | RQG-018, REST-004 |
 | Módulo ofimático (Excel / CSV) | RQG-019, REST-005 |

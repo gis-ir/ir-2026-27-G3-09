@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="9eFNu0ANO1au" classes="attribute" acceptedChildren=":Proteus-none" acceptedParents="entity-class association">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[is_available]]></stringProperty>
+    <stringProperty name="type" category="general"><![CDATA[Boolean]]></stringProperty>
+    <markdownProperty name="description" category="detail"><![CDATA[Indica si el repartidor puede recibir pedidos (por ejemplo, no lo está si está de descanso).]]></markdownProperty>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children/>
+</object>

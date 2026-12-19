@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="BqACRVBU6w69" classes="attribute" acceptedChildren=":Proteus-none" acceptedParents="entity-class association">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[has_open_account]]></stringProperty>
+    <stringProperty name="type" category="general"><![CDATA[Boolean]]></stringProperty>
+    <markdownProperty name="description" category="detail"><![CDATA[Indica si el cliente tiene pactada la cuenta abierta con facturación a fin de mes; si no, paga al contado.]]></markdownProperty>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children/>
+</object>

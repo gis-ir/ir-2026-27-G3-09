@@ -2,7 +2,7 @@
 <object id="ZKCxw6exGG7g" classes="specific-data" acceptedChildren=":Proteus-none" acceptedParents="information-requirement">
   <properties>
     <stringProperty name=":Proteus-name" category="general"><![CDATA[capacidadRemanente]]></stringProperty>
-    <markdownProperty name="description" category="general"><![CDATA[Capacidad libre del vehículo (derivado de capacidad menos la carga que queda por entregar). Pendiente de la decisión sobre capacidad en sacos o carga actual en Vehicle.]]></markdownProperty>
+    <markdownProperty name="description" category="general"><![CDATA[Sacos que aún caben en el vehículo (derivado de su capacidad en palés, de los sacos por palé de cada tipo de hielo y de los sacos cargados que quedan por entregar).]]></markdownProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
   <children/>

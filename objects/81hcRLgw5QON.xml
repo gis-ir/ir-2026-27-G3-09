@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="81hcRLgw5QON" classes="specific-data" acceptedChildren=":Proteus-none" acceptedParents="information-requirement">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[totalCuentaAbierta]]></stringProperty>
+    <markdownProperty name="description" category="general"><![CDATA[Importe entregado a cuenta abierta en la jornada (derivado de los pedidos del día a cuenta abierta; no se arquea, REGN-013).]]></markdownProperty>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children/>
+</object>
