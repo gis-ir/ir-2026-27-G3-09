@@ -8,7 +8,7 @@
     <traceProperty name="sources" category="general" acceptedTargets="stakeholder" traceType=":Proteus-information-source"/>
     <markdownProperty name="text" category="detail"><![CDATA[El diagrama modela cómo el sistema atiende y resuelve una avería comunicada sobre un arcón congelador cedido a un Cliente Externo. El sistema gestiona la apertura de la incidencia, la asignación y el diagnóstico técnico por parte del Técnico Frigorista, y la decisión entre reparar el equipo en el local o sustituirlo con apoyo del Repartidor, manteniendo la tarifa bonificada asociada al cliente.
 
-Actores: Cliente Externo (notifica aviso, ①), Gestor de Admin. y Tráfico (registra aviso, coordina sustitución y cierra orden, ①⑤⑦), Técnico Frigorista (inspecciona, diagnostica y repara in situ, ③④⑤) y Repartidor (entrega arcón nuevo y retira equipo averiado, ⑤).]]></markdownProperty>
+Actores: Cliente Externo (notifica el aviso desde el portal, ①), Gestor de Administración y Tráfico (registra los avisos telefónicos, coordina la sustitución y cierra la orden, ①⑤⑦), Técnico Frigorista (inspecciona, diagnostica y repara in situ, ③④⑤) y Repartidor (puede registrar el aviso desde la app, ①, y entrega el arcón nuevo y retira el averiado, ⑤).]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency"/>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>

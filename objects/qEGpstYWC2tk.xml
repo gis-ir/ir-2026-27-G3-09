@@ -13,7 +13,7 @@
     <traceProperty name="sources" category="general" acceptedTargets="stakeholder" traceType=":Proteus-information-source"/>
     <markdownProperty name="description" category="detail"><![CDATA[Este proceso se activa cuando un Cliente Externo solicita un pedido urgente. La solicitud llega al Sistema Central, que registra la demanda y consulta en tiempo real la ubicación GPS y el stock sobrante de los vehículos disponibles.
 
-Si existe una opción viable, el Sistema Central asigna el pedido al camión que mejor puede atenderlo y recalcula su ruta, enviando la notificación correspondiente al Repartidor. Si no existe capacidad disponible o ningún vehículo puede realizar la entrega, el Sistema Central rechaza la solicitud y informa al cliente.
+Si existe una opción viable, el Sistema Central propone el camión que mejor puede atenderlo y el Gestor de Administración y Tráfico confirma la asignación (o elige otro repartidor) desde el panel web. A continuación, el Sistema Central recalcula la ruta y envía la notificación correspondiente al Repartidor. Si no existe capacidad disponible o ningún vehículo puede realizar la entrega, el Sistema Central rechaza la solicitud y informa al cliente.
 
 El Repartidor recibe la nueva parada, se desvía de su recorrido habitual y entrega los sacos al Cliente Externo. A continuación registra el cobro efectuado y informa al Sistema Central, que registra el cierre del pedido urgente. Finalmente, el pedido terminado puede visualizarse desde el panel web.]]></markdownProperty>
     <fileProperty name="diagram" category="detail" tooltip="file-info"><![CDATA[]]></fileProperty>

@@ -1,13 +1,16 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <object id="MjqZKqxyaEyj" classes="use-case-step use-case-action actor-action actor-system-action actor-system-step" acceptedChildren="use-case-exception" acceptedParents="use-case conditional-branch">
   <properties>
-    <stringProperty name=":Proteus-name" category="general"><![CDATA[Paso 1: Registrar avería del arcón]]></stringProperty>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[Paso 1: Notificar avería del arcón]]></stringProperty>
     <markdownProperty name="condition" category="general" tooltip="step-condition"><![CDATA[]]></markdownProperty>
     <traceProperty name="actor" category="general" acceptedTargets="system-actor" traceType=":Proteus-dependency" maxTargetsNumber="1">
-      <trace target="E7WY3KpwR55i" traceType=":Proteus-dependency"/>
+      <trace target="lkCmBWqMUmhG" traceType=":Proteus-dependency"/>
     </traceProperty>
-    <markdownProperty name="description" category="general" tooltip="actor-action-description"><![CDATA[registra en el panel web la avería comunicada por el Cliente Externo, indicando el número de serie del arcón]]></markdownProperty>
+    <markdownProperty name="description" category="general" tooltip="actor-action-description"><![CDATA[notifica desde el portal de clientes la avería de su arcón, indicando el tipo de fallo y una descripción breve]]></markdownProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
-  <children/>
+  <children>
+    <child id="hyqeeeR6LKNb"/>
+    <child id="7axDYvh79Nwu"/>
+  </children>
 </object>

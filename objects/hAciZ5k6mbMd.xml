@@ -33,6 +33,7 @@ Conductor y repartidor de ruta de Hielos Mairena. Utiliza la aplicación móvil 
 - Confirmar el stock físico cargado en el camión al inicio de la jornada (sacos de cubitos, bolsas de hielo picado y cóctel).
 - Registrar cada entrega realizada en el establecimiento del cliente, anotando cantidades y recogiendo la firma o conformidad.
 - Registrar el cobro directo de cada venta (en efectivo o mediante datáfono) y emitir el ticket correspondiente a través de la impresora térmica Bluetooth del camión.
+- Avisar de las averías de los arcones cedidos a los clientes de su ruta.
 - Notificar incidencias mecánicas o caídas del equipo de frío del vehículo enviando automáticamente las coordenadas GPS y el tipo de avería para recibir asistencia inmediata.
 - Ejecutar el arqueo y cierre digital de caja al finalizar el reparto, registrando el conteo final de efectivo y justificando mermas o sacos rotos en caso de descuadre.]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement" traceType=":Proteus-dependency">

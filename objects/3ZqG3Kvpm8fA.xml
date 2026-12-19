@@ -3,9 +3,11 @@
   <properties>
     <stringProperty name=":Proteus-name" category="general"><![CDATA[Paso 4: Selección de repartidor]]></stringProperty>
     <markdownProperty name="condition" category="general" tooltip="step-condition"><![CDATA[]]></markdownProperty>
-    <markdownProperty name="description" category="general" tooltip="system-action-description"><![CDATA[evalúa automáticamente la viabilidad de la entrega y selecciona al Repartidor que ofrece las mejores condiciones para realizarla]]></markdownProperty>
+    <markdownProperty name="description" category="general" tooltip="system-action-description"><![CDATA[evalúa automáticamente la viabilidad de la entrega y propone al Gestor de Administración y Tráfico el Repartidor que ofrece las mejores condiciones para realizarla]]></markdownProperty>
     <stringProperty name="performance" category="general" tooltip="performance"><![CDATA[]]></stringProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
-  <children/>
+  <children>
+    <child id="mj4m2vhWuV9B"/>
+  </children>
 </object>

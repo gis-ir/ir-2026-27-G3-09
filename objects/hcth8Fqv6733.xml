@@ -22,7 +22,7 @@
     </traceProperty>
     <markdownProperty name="description" category="detail"><![CDATA[-          Rol: Usuario administrador del Panel Web centralizado. 
 
--          Responsabilidades: Deja de introducir los albaranes a mano. Tendrá control del inventario en la fábrica y además de ello, su rol evolucionará también a la supervisión de los pedidos, actuando en el rebalanceo dinámico de rutas para asignar pedidos urgentes basándose en la geolocalización de la flota, la administración de la trazabilidad de los arcones cedidos vinculados a la ficha de cada cliente y validación de las liquidaciones de caja generadas automáticamente por los repartidores. ]]></markdownProperty>
+-          Responsabilidades: Deja de introducir los albaranes a mano. Tendrá control del inventario en la fábrica (incluido el registro de lotes producidos, que comparte con el Operario de Fábrica y Almacén) y además de ello, su rol evolucionará también a la supervisión de los pedidos, actuando en el rebalanceo dinámico de rutas para confirmar la asignación de pedidos urgentes que el sistema propone a partir de la geolocalización de la flota, la administración de la trazabilidad de los arcones cedidos vinculados a la ficha de cada cliente y validación de las liquidaciones de caja generadas automáticamente por los repartidores. ]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement" traceType=":Proteus-dependency">
       <trace target="s6fOlUlHv6sL" traceType=":Proteus-dependency"/>
     </traceProperty>

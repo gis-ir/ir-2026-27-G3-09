@@ -14,7 +14,7 @@
     <markdownProperty name="description" category="detail"><![CDATA[El sistema se comportará como se describe en el siguiente caso de uso cuando un Repartidor finalice su jornada de reparto y realice el arqueo y cierre de caja diario en su terminal móvil para su posterior validación en la oficina central.]]></markdownProperty>
     <markdownProperty name="precondition" category="pre-post"><![CDATA[El Repartidor ha iniciado sesión en la aplicación móvil, ha completado las entregas de su ruta del día y el terminal dispone de sincronización de datos con el sistema central.]]></markdownProperty>
     <markdownProperty name="postcondition" category="pre-post"><![CDATA[La jornada de reparto queda cerrada y bloqueada en el terminal móvil, el arqueo de efectivo y stock queda registrado y el informe de liquidación queda validado por el Gestor de Administración y Tráfico.]]></markdownProperty>
-    <enumProperty name="importance" category="priority" tooltip="importance" choices="tbd critical high medium low optional">medium</enumProperty>
+    <enumProperty name="importance" category="priority" tooltip="importance" choices="tbd critical high medium low optional">critical</enumProperty>
     <enumProperty name="urgency" category="priority" tooltip="urgency" choices="tbd high medium low">medium</enumProperty>
     <enumProperty name="status" category="priority" tooltip="status" choices="tbd draft awaiting-qa awaiting-validation validated">draft</enumProperty>
     <enumProperty name="stability" category="priority" tooltip="stability" choices="tbd low medium high">tbd</enumProperty>

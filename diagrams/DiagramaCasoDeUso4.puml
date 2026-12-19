@@ -35,7 +35,7 @@ skinparam rectangle {
 left to right direction
 
 actor "\nRepartidor" as REP
-actor "\nGestor de Admin.\ny Tráfico" as GAT
+actor "\nGestor de Administración\ny Tráfico" as GAT
 actor "\nMecánico de Flota" as SUP
 
 rectangle "Sistema de Gestión de Flota e Incidencias" {

@@ -16,7 +16,7 @@
     </traceProperty>
     <markdownProperty name="description" category="detail"><![CDATA[-          Rol: Personal operativo de producción de hielo, estiba y gestión digital del inventario en cámaras frigoríficas y almacenes (sede central de Mairena y almacén de Estepona).
 
--          Responsabilidades: Pasa de gestionar el almacenamiento y la salida de palés sin registro digital a registrar en la plataforma cada lote de hielo producido (tipo, cantidad y cámara de almacenamiento), colaborar en la preparación y verificación de la carga de los camiones de reparto y registrar la recepción de traslados entre almacenes, manteniendo actualizado el inventario en tiempo real.]]></markdownProperty>
+-          Responsabilidades: Pasa de gestionar el almacenamiento y la salida de palés sin registro digital a registrar en la plataforma (junto con el Gestor de Administración y Tráfico, que también puede hacerlo) cada lote de hielo producido (tipo, cantidad y cámara de almacenamiento), colaborar en la preparación y verificación de la carga de los camiones de reparto y registrar la recepción de traslados entre almacenes, manteniendo actualizado el inventario en tiempo real.]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement" traceType=":Proteus-dependency">
       <trace target="rzZB91Ok1bZf" traceType=":Proteus-dependency"/>
     </traceProperty>

@@ -14,7 +14,7 @@
     <traceProperty name="participates-in" category="detail" acceptedTargets="business-process" traceType=":Proteus-dependency"/>
     <markdownProperty name="description" category="detail"><![CDATA[-          Rol: Personal de soporte administrativo, atención telefónica, contabilidad y control operativo central. 
 
--          Responsabilidades: 2 personas ubicadas en la oficina central que gestionan el soporte operativo de la empresa. Se ocupan de atender el teléfono cuando los clientes no llaman directamente a los repartidores, pasar los datos de ventas a la aplicación SolucionaTech y llevar la contabilidad en Excel. También controlan a mano el inventario de congeladores cedidos a clientes mediante sus números de serie y emiten las facturas mensuales de las grandes cuentas.]]></markdownProperty>
+-          Responsabilidades: 2 personas ubicadas en la oficina central que gestionan el soporte operativo de la empresa. Se ocupan de atender el teléfono cuando los clientes no llaman directamente a los repartidores, pasar los datos de ventas a la aplicación SolucionaTec y llevar la contabilidad en Excel. También controlan a mano el inventario de congeladores cedidos a clientes mediante sus números de serie y emiten las facturas mensuales de las grandes cuentas.]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement" traceType=":Proteus-dependency"/>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
