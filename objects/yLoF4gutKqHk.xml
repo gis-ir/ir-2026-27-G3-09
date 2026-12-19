@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="yLoF4gutKqHk" classes="enum-value" acceptedChildren=":Proteus-none" acceptedParents="enumeration">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[RETRY_AT_END]]></stringProperty>
+    <markdownProperty name="description" category="detail"><![CDATA[Local cerrado que abrirá más tarde: la parada pasa al final de la ruta para reintentarla.]]></markdownProperty>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children/>
+</object>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="LNQDuzzd9PgF" classes="enum-value" acceptedChildren=":Proteus-none" acceptedParents="enumeration">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[REMOVED]]></stringProperty>
+    <markdownProperty name="description" category="detail"><![CDATA[El cliente no abre ese día: la parada sale de la ruta y el pedido vuelve a planificarse otro día.]]></markdownProperty>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children/>
+</object>
