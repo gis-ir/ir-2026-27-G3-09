@@ -16,10 +16,10 @@
 - `assignFreezer(serialNumber, customerId, tariff): AssignmentContract` — Crea el contrato de cesión del arcón al cliente, aplica la tarifa correspondiente (RQF-016) y genera la orden de instalación para el repartidor. No se permite más de una cesión activa por arcón.
 - `confirmInstallation(serialNumber, driverId): void` — Confirma desde la app que el arcón se ha instalado en el local del cliente.
 - `withdrawFreezer(serialNumber, reason): void` — Finaliza la cesión, retira el arcón y actualiza la tarifa del cliente (RQF-016).
-- `getFreezers(filter): List<Freezer>` — Consulta los arcones y su estado. Un cliente solo obtiene el arcón de su establecimiento (RQF-018).
+- `getFreezers(filter): List<Freezer>` — Consulta los arcones y su estado. Un cliente solo obtiene el arcón de su establecimiento (RQF-018, RQF-028).
 - `getConsumptionAlerts(): List<ConsumptionAlert>` — Devuelve los clientes con arcón cuyo consumo está por debajo del mínimo acordado o que no han hecho pedidos recientemente (RQF-017, CON-003).
 
-**Requisitos relacionados:** CU-005, RQF-015, RQF-016, RQF-017, RQF-018, CON-003.]]></markdownProperty>
+**Requisitos relacionados:** CU-005, RQF-015, RQF-016, RQF-017, RQF-018, RQF-028, CON-003.]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency">
       <trace target="6kr2tAutHb7V" traceType=":Proteus-dependency"/>
       <trace target="siwRgEYbGTRB" traceType=":Proteus-dependency"/>

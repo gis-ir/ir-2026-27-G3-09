@@ -15,11 +15,11 @@
 - `generatePlanningDraft(date): List<Route>` — Genera un borrador de rutas para la fecha indicada a partir de los pedidos pendientes, los vehículos disponibles y la ubicación de los clientes (apoyándose en SC-005).
 - `publishPlanning(date, routes): void` — Valida y publica la planificación revisada por el gestor, dejándola disponible en la App del Repartidor (RQF-001).
 - `getAssignedRoute(driverId, date): Route` — Devuelve al repartidor su ruta del día con las paradas ordenadas y los sacos de cada pedido (RQF-001).
-- `confirmLoad(routeId, bags): void` — Registra la carga del camión y descuenta los sacos de los lotes de hielo correspondientes (RQF-002).
-- `registerDelivery(stopId, lines, paymentMethod, signature): Ticket` — Registra la entrega realizada con su forma de cobro (REGN-005) y la firma del cliente, marca la parada como entregada y devuelve los datos del ticket que la app enviará a la impresora térmica (RQF-003, RQF-005).
-- `rescheduleStop(stopId, reason): void` — Marca una parada como no realizada (por ejemplo, cliente cerrado) para su reprogramación.
+- `confirmLoad(routeId, sacks): void` — Registra la carga del camión y descuenta los sacos de los lotes de hielo correspondientes (RQF-002).
+- `registerDelivery(stopId, lines, paymentMethod, signature): Ticket` — Registra la entrega realizada con su forma de cobro (REGN-005) y la firma del cliente, marca la parada como entregada (DELIVERED) y devuelve los datos del ticket que la app enviará a la impresora térmica (RQF-003, RQF-005).
+- `rescheduleStop(stopId, opensLater): void` — Gestiona una parada con el cliente cerrado: si abrirá más tarde, la pasa al final de la ruta (RETRY_AT_END) y recalcula el orden; si no abre ese día, la saca de la ruta (REMOVED), deja el pedido pendiente de planificar y avisa al gestor (RQF-023).
 
-**Requisitos relacionados:** CU-001, RQF-001, RQF-002, RQF-003, RQF-005, REGN-005.]]></markdownProperty>
+**Requisitos relacionados:** CU-001, RQF-001, RQF-002, RQF-003, RQF-005, RQF-023, REGN-005.]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency">
       <trace target="WjVcy4gWYGej" traceType=":Proteus-dependency"/>
       <trace target="PTeAAmyqoGWg" traceType=":Proteus-dependency"/>

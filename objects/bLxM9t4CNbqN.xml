@@ -15,9 +15,9 @@
 - `importCensus(file, kind): ImportReport` — Importa desde un fichero .xlsx o .csv el censo de clientes o el de arcones cedidos con sus números de serie. Devuelve un informe con los registros importados y los rechazados junto con el motivo (RQG-019, REST-005).
 - `exportSettlements(from, to, format): File` — Exporta los cierres de caja validados en un periodo.
 - `exportInvoices(from, to, format): File` — Exporta las facturas y albaranes de un periodo.
-- `exportStock(format): File` — Exporta las existencias actuales de hielo.
+- `exportStock(format): File` — Exporta las existencias actuales de hielo (RQF-030).
 
-**Requisitos relacionados:** RQG-019, REST-005.]]></markdownProperty>
+**Requisitos relacionados:** RQG-019, RQF-030, REST-005.]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency">
       <trace target="JcYsoLCtFj3B" traceType=":Proteus-dependency"/>
       <trace target="6kr2tAutHb7V" traceType=":Proteus-dependency"/>
