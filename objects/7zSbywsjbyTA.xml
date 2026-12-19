@@ -17,7 +17,7 @@ el vehículo asignado está disponible y existe mercancía disponible en el alma
     <markdownProperty name="postcondition" category="pre-post"><![CDATA[Las entregas realizadas han quedado registradas en el sistema, el inventario de salida se ha actualizado, los cobros de cada entrega han quedado registrados , se han generado e impreso los tickets de las entregas realizadas, la ruta asignada ha quedado finalizada y el vehículo ha regresado a la sede.]]></markdownProperty>
     <enumProperty name="importance" category="priority" tooltip="importance" choices="tbd critical high medium low optional">high</enumProperty>
     <enumProperty name="urgency" category="priority" tooltip="urgency" choices="tbd high medium low">medium</enumProperty>
-    <enumProperty name="status" category="priority" tooltip="status" choices="tbd draft awaiting-qa awaiting-validation validated">draft</enumProperty>
+    <enumProperty name="status" category="priority" tooltip="status" choices="tbd draft awaiting-qa awaiting-validation validated">validated</enumProperty>
     <enumProperty name="stability" category="priority" tooltip="stability" choices="tbd low medium high">tbd</enumProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement" traceType=":Proteus-dependency">
       <trace target="hnriTWaEjPfj" traceType=":Proteus-dependency"/>

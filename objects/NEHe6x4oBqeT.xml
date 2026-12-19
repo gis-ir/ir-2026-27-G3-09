@@ -14,7 +14,7 @@
     <markdownProperty name="description" category="detail"><![CDATA[La infraestructura del servidor central deberá soportar el trabajo simultáneo de al menos 100 usuarios activos (incluyendo a los repartidores en ruta, el personal administrativo y técnico, y los clientes que acceden al sistema para realizar pedidos o consultar su historial) sin experimentar degradación perceptible en el rendimiento ni bloqueos de transacciones.]]></markdownProperty>
     <enumProperty name="importance" category="priority" tooltip="importance" choices="tbd critical high medium low optional">medium</enumProperty>
     <enumProperty name="urgency" category="priority" tooltip="urgency" choices="tbd high medium low">medium</enumProperty>
-    <enumProperty name="status" category="priority" tooltip="status" choices="tbd draft awaiting-qa awaiting-validation validated">draft</enumProperty>
+    <enumProperty name="status" category="priority" tooltip="status" choices="tbd draft awaiting-qa awaiting-validation validated">validated</enumProperty>
     <enumProperty name="stability" category="priority" tooltip="stability" choices="tbd low medium high">high</enumProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement" traceType=":Proteus-dependency">
       <trace target="ptoz5CebMGRy" traceType=":Proteus-dependency" />

@@ -14,7 +14,7 @@
     <markdownProperty name="description" category="detail"><![CDATA[La aplicación móvil deberá integrarse con las impresoras térmicas Bluetooth que llevan los repartidores en sus vehículos. Al confirmar un cobro o entrega en el local, el sistema deberá generar un documento con los datos de la transacción y enviarlo por Bluetooth mediante comandos de impresión térmica (protocolo ESC/POS). Esto permite mantener el flujo de trabajo actual exigido por los pequeños establecimientos de hostelería sin cambiar su operativa física habitual. ]]></markdownProperty>
     <enumProperty name="importance" category="priority" tooltip="importance" choices="tbd critical high medium low optional">high</enumProperty>
     <enumProperty name="urgency" category="priority" tooltip="urgency" choices="tbd high medium low">high</enumProperty>
-    <enumProperty name="status" category="priority" tooltip="status" choices="tbd draft awaiting-qa awaiting-validation validated">draft</enumProperty>
+    <enumProperty name="status" category="priority" tooltip="status" choices="tbd draft awaiting-qa awaiting-validation validated">validated</enumProperty>
     <enumProperty name="stability" category="priority" tooltip="stability" choices="tbd low medium high">medium</enumProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement general-requirement software-requirement" traceType=":Proteus-dependency">
       <trace target="NmnCaZJTN49Y" traceType=":Proteus-dependency"/>

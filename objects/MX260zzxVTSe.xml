@@ -14,7 +14,7 @@
     <markdownProperty name="description" category="detail"><![CDATA[La interfaz de la aplicación móvil del repartidor deberá contar con tipografías legibles, botones táctiles de gran tamaño, contraste visual adecuado para su uso en exteriores con luz solar intensa y flujos de trabajo reducidos a un máximo de tres pulsaciones por acción habitual (como confirmar entrega o imprimir ticket), garantizando un manejo intuitivo para usuarios con escasa experiencia tecnológica.]]></markdownProperty>
     <enumProperty name="importance" category="priority" tooltip="importance" choices="tbd critical high medium low optional">critical</enumProperty>
     <enumProperty name="urgency" category="priority" tooltip="urgency" choices="tbd high medium low">high</enumProperty>
-    <enumProperty name="status" category="priority" tooltip="status" choices="tbd draft awaiting-qa awaiting-validation validated">draft</enumProperty>
+    <enumProperty name="status" category="priority" tooltip="status" choices="tbd draft awaiting-qa awaiting-validation validated">validated</enumProperty>
     <enumProperty name="stability" category="priority" tooltip="stability" choices="tbd low medium high">high</enumProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement" traceType=":Proteus-dependency">
       <trace target="NmnCaZJTN49Y" traceType=":Proteus-dependency" />

@@ -14,7 +14,7 @@
     <markdownProperty name="description" category="detail"><![CDATA[El sistema deberá incluir un módulo de conversión de datos para la generación y lectura de archivos .xlsx y .csv. Por un lado, deberá permitir la migración inicial desde los archivos Excel actuales que utiliza la empresa (censo de clientes y números de serie de los arcones cedidos). Por otro lado, deberá permitir la exportación automatizada del resumen diario de liquidación de caja y facturación agrupada para que el equipo de oficina continúe alimentando su contabilidad sin fricciones administrativas. ]]></markdownProperty>
     <enumProperty name="importance" category="priority" tooltip="importance" choices="tbd critical high medium low optional">critical</enumProperty>
     <enumProperty name="urgency" category="priority" tooltip="urgency" choices="tbd high medium low">high</enumProperty>
-    <enumProperty name="status" category="priority" tooltip="status" choices="tbd draft awaiting-qa awaiting-validation validated">draft</enumProperty>
+    <enumProperty name="status" category="priority" tooltip="status" choices="tbd draft awaiting-qa awaiting-validation validated">validated</enumProperty>
     <enumProperty name="stability" category="priority" tooltip="stability" choices="tbd low medium high">medium</enumProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement general-requirement software-requirement" traceType=":Proteus-dependency">
       <trace target="8VTeuSKFsotF" traceType=":Proteus-dependency"/>

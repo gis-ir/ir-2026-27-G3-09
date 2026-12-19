@@ -14,8 +14,8 @@
     <markdownProperty name="description" category="detail"><![CDATA[El sistema deberá proporcionar a los clientes externos un portal web de autoservicio accesible mediante autenticación segura para consultar su catálogo de productos con tarifas personalizadas según contrato de arcón, tramitar pedidos de hielo telemáticos (ordinarios o urgentes), consultar el estado de sus pedidos y acceder al histórico de albaranes y facturas.]]></markdownProperty>
     <enumProperty name="importance" category="priority" tooltip="importance" choices="tbd critical high medium low optional">high</enumProperty>
     <enumProperty name="urgency" category="priority" tooltip="urgency" choices="tbd high medium low">medium</enumProperty>
-    <enumProperty name="status" category="priority" tooltip="status" choices="tbd draft awaiting-qa awaiting-validation validated">draft</enumProperty>
-    <enumProperty name="stability" category="priority" tooltip="stability" choices="tbd low medium high">tbd</enumProperty>
+    <enumProperty name="status" category="priority" tooltip="status" choices="tbd draft awaiting-qa awaiting-validation validated">validated</enumProperty>
+    <enumProperty name="stability" category="priority" tooltip="stability" choices="tbd low medium high">high</enumProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement general-requirement software-requirement" traceType=":Proteus-dependency">
       <trace target="Z88J7DaNSzMz" traceType=":Proteus-dependency"/>
       <trace target="objn006-portal-clientes" traceType=":Proteus-dependency"/>
