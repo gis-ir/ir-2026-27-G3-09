@@ -34,7 +34,7 @@ skinparam rectangle {
 
 left to right direction
 
-actor "\nGestor de Administración\ny Tráfico" as Gestor
+actor "\nGestor de Admin.\ny Tráfico" as Gestor
 actor "\nOperario de Fábrica\ny Almacén" as Operario
 actor "\nRepartidor" as Repartidor
 actor "\nCliente Externo" as Cliente

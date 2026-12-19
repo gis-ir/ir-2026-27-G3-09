@@ -19,7 +19,7 @@ skinparam rectangle {
 }
 skinparam ArrowColor #444444
 
-actor "Gestor de Administración\ny Tráfico" as GESTOR
+actor "Gestor de Admin.\ny Tráfico" as GESTOR
 
 rectangle "Sistema de Gestión de Cesión de Arcones" {
   usecase "① Iniciar cesión de arcón\ndesde la ficha del cliente" as UC1

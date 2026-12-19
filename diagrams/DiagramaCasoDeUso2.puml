@@ -37,7 +37,7 @@ left to right direction
 
 actor "\nCliente Externo" as CLI
 actor "\nRepartidor\n(el mejor de N)" as REP
-actor "\nGestor de Administración\ny Tráfico" as GAT
+actor "\nGestor de Admin.\ny Tráfico" as GAT
 
 rectangle "Sistema de Gestión de Rutas y Entregas" {
 
