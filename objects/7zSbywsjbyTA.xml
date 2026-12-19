@@ -26,6 +26,7 @@ el vehículo asignado está disponible y existe mercancía disponible en el alma
       <trace target="stLxjEexRzWr" traceType=":Proteus-dependency"/>
       <trace target="m5uxTYyfhoML" traceType=":Proteus-dependency"/>
       <trace target="sxMPQ5tDEyTH" traceType=":Proteus-dependency"/>
+      <trace target="Hk2ev3y2DZrf" traceType=":Proteus-dependency"/>
     </traceProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
