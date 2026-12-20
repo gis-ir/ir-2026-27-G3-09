@@ -17,7 +17,7 @@
     </traceProperty>
     <markdownProperty name="description" category="detail"><![CDATA[**Tipo de actor:** Humano (Soporte Técnico de Flota).
 
-**Canal de interacción:** Módulo de mantenimiento del panel web / dispositivo móvil del taller para recepción de avisos de averías en ruta, órdenes de reparación e historial de vehículos.
+**Canal de interacción:** Módulo de incidencias del panel web, con perfil técnico restringido, para la recepción de avisos de averías en ruta, órdenes de reparación e historial de vehículos.
 
 **Descripción:**
 Personal mecánico encargado del mantenimiento preventivo y correctivo de la flota de camiones y tráileres de reparto de Hielos Mairena.

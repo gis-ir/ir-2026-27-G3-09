@@ -17,7 +17,7 @@ El cliente selecciona los productos y las cantidades, indica si el pedido es urg
 
 El cliente puede consultar el comprobante y el estado del pedido en el portal. Si la solicitud es urgente, el Sistema Central activa el proceso de rebalanceo dinámico de rutas (PRON-002). Si el pedido es ordinario, el pedido queda incorporado a la planificación diaria y pasa a estar listo para su reparto habitual.]]></markdownProperty>
     <fileProperty name="diagram" category="detail" tooltip="file-info"><![CDATA[]]></fileProperty>
-    <enumProperty name="importance" category="detail" tooltip="importance" choices="tbd critical high medium low optional">tbd</enumProperty>
+    <enumProperty name="importance" category="detail" tooltip="importance" choices="tbd critical high medium low optional">high</enumProperty>
     <integerProperty name="width" category="detail" tooltip="width-info">98</integerProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement" traceType=":Proteus-dependency">
       <trace target="ptoz5CebMGRy" traceType=":Proteus-dependency"/>

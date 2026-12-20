@@ -19,7 +19,7 @@ Si existe una discrepancia, el Repartidor introduce el motivo correspondiente, c
 
 El Gestor de Administración y Tráfico revisa y valida el informe desde el panel web. Tras la validación, la caja y la jornada quedan cerradas correctamente.]]></markdownProperty>
     <fileProperty name="diagram" category="detail" tooltip="file-info"><![CDATA[]]></fileProperty>
-    <enumProperty name="importance" category="detail" tooltip="importance" choices="tbd critical high medium low optional">tbd</enumProperty>
+    <enumProperty name="importance" category="detail" tooltip="importance" choices="tbd critical high medium low optional">critical</enumProperty>
     <integerProperty name="width" category="detail" tooltip="width-info">98</integerProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement" traceType=":Proteus-dependency">
       <trace target="8VTeuSKFsotF" traceType=":Proteus-dependency"/>

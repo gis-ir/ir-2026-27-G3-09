@@ -14,8 +14,8 @@
     <stringProperty name="as-role" category="detail"><![CDATA[Gestor de Administración y Tráfico]]></stringProperty>
     <markdownProperty name="i-want-to" category="detail"><![CDATA[ver la posición de los camiones sobre un mapa y que el sistema calcule las distancias y los tiempos de llegada entre las paradas]]></markdownProperty>
     <markdownProperty name="so-that" category="detail"><![CDATA[planificar las rutas y decidir qué camión puede atender un pedido urgente sin tener que hacer los cálculos a mano.]]></markdownProperty>
-    <enumProperty name="importance" category="detail" tooltip="importance" choices="tbd critical high medium low optional">tbd</enumProperty>
-    <enumProperty name="priority" category="detail" tooltip="priority" choices="tbd high medium low">tbd</enumProperty>
+    <enumProperty name="importance" category="detail" tooltip="importance" choices="tbd critical high medium low optional">high</enumProperty>
+    <enumProperty name="priority" category="detail" tooltip="priority" choices="tbd high medium low">high</enumProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement" traceType=":Proteus-dependency"/>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>

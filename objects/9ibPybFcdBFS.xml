@@ -14,8 +14,8 @@
     <stringProperty name="as-role" category="detail"><![CDATA[administrador del sistema]]></stringProperty>
     <markdownProperty name="i-want-to" category="detail"><![CDATA[quiero acceder a la geolocalización del dispositivo móvil del repartidor ]]></markdownProperty>
     <markdownProperty name="so-that" category="detail"><![CDATA[para obtener sus coordenadas exactas en tiempo real y permitir el cálculo de rutas dinámicas ante imprevistos. ]]></markdownProperty>
-    <enumProperty name="importance" category="detail" tooltip="importance" choices="tbd critical high medium low optional">tbd</enumProperty>
-    <enumProperty name="priority" category="detail" tooltip="priority" choices="tbd high medium low">tbd</enumProperty>
+    <enumProperty name="importance" category="detail" tooltip="importance" choices="tbd critical high medium low optional">high</enumProperty>
+    <enumProperty name="priority" category="detail" tooltip="priority" choices="tbd high medium low">high</enumProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement" traceType=":Proteus-dependency"/>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>

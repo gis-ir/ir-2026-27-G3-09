@@ -14,8 +14,8 @@
     <markdownProperty name="description" category="detail"><![CDATA[El sistema deberá permitir al repartidor solicitar desde la aplicación móvil una recarga de sacos en fábrica cuando le quede poco stock a bordo, avisar al gestor y al operario de fábrica y almacén para que preparen la reposición y sumar los sacos recargados al stock de la jornada.]]></markdownProperty>
     <enumProperty name="importance" category="priority" tooltip="importance" choices="tbd critical high medium low optional">medium</enumProperty>
     <enumProperty name="urgency" category="priority" tooltip="urgency" choices="tbd high medium low">medium</enumProperty>
-    <enumProperty name="status" category="priority" tooltip="status" choices="tbd draft awaiting-qa awaiting-validation validated">draft</enumProperty>
-    <enumProperty name="stability" category="priority" tooltip="stability" choices="tbd low medium high">low</enumProperty>
+    <enumProperty name="status" category="priority" tooltip="status" choices="tbd draft awaiting-qa awaiting-validation validated">validated</enumProperty>
+    <enumProperty name="stability" category="priority" tooltip="stability" choices="tbd low medium high">medium</enumProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement" traceType=":Proteus-dependency">
       <trace target="sTWVBQG47aci" traceType=":Proteus-dependency"/>
       <trace target="sxMPQ5tDEyTH" traceType=":Proteus-dependency"/>

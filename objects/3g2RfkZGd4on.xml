@@ -20,7 +20,7 @@
 	3. Diagnóstico y reparación in situ: El mecánico evalúa el vehículo. Si es reparable en el lugar, efectúa la reparación. El repartidor avisa a los clientes afectados sobre el retraso ocasionado y continúa con su ruta de reparto.
 	4. Si no es reparable in situ: Si la avería es grave y no puede arreglarse en el camino, se moviliza el camión de vuelta al taller de la fábrica para su reparación profunda y el repartidor avisa a los clientes de que no se podrá realizar el pedido previsto en esa ruta.]]></markdownProperty>
     <fileProperty name="diagram" category="detail" tooltip="file-info"><![CDATA[]]></fileProperty>
-    <enumProperty name="importance" category="detail" tooltip="importance" choices="tbd critical high medium low optional">tbd</enumProperty>
+    <enumProperty name="importance" category="detail" tooltip="importance" choices="tbd critical high medium low optional">high</enumProperty>
     <integerProperty name="width" category="detail" tooltip="width-info">98</integerProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement" traceType=":Proteus-dependency"/>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
