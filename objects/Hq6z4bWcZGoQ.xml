@@ -24,7 +24,7 @@
 	7. Expedición de recibo: Se imprime un doble ticket a través de la aplicación móvil con una impresora portátil, quedándose el repartidor con una copia y otra el cliente.
 	8. Al finalizar el día, el repartidor realiza la suma manual de tickets y el conteo del efectivo, entregando las cuentas a la oficina para su validación definitiva y registro contable en Excel.]]></markdownProperty>
     <fileProperty name="diagram" category="detail" tooltip="file-info"><![CDATA[]]></fileProperty>
-    <enumProperty name="importance" category="detail" tooltip="importance" choices="tbd critical high medium low optional">tbd</enumProperty>
+    <enumProperty name="importance" category="detail" tooltip="importance" choices="tbd critical high medium low optional">critical</enumProperty>
     <integerProperty name="width" category="detail" tooltip="width-info">98</integerProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement" traceType=":Proteus-dependency"/>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>

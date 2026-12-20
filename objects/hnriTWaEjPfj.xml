@@ -19,7 +19,7 @@ Durante el recorrido, el Repartidor atiende las paradas asignadas en el orden es
 
 El Sistema Central registra cada entrega y transacción en tiempo real. Al terminar todas las paradas, el Repartidor retorna el vehículo a la sede y la ruta queda finalizada.]]></markdownProperty>
     <fileProperty name="diagram" category="detail" tooltip="file-info"><![CDATA[]]></fileProperty>
-    <enumProperty name="importance" category="detail" tooltip="importance" choices="tbd critical high medium low optional">tbd</enumProperty>
+    <enumProperty name="importance" category="detail" tooltip="importance" choices="tbd critical high medium low optional">critical</enumProperty>
     <integerProperty name="width" category="detail" tooltip="width-info">98</integerProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement" traceType=":Proteus-dependency">
       <trace target="9Dmh6YqRrQQ4" traceType=":Proteus-dependency"/>

@@ -14,8 +14,8 @@
     <markdownProperty name="description" category="detail"><![CDATA[El sistema deberá permitir al repartidor marcar una parada como «Cliente cerrado» y elegir entre reintentarla al final de la ruta, recalculando el orden de las paradas, o sacarla de la ruta del día porque el cliente no va a abrir. En este segundo caso, el pedido deberá volver a quedar pendiente y el sistema avisará al gestor para que lo incluya en la planificación de otro día.]]></markdownProperty>
     <enumProperty name="importance" category="priority" tooltip="importance" choices="tbd critical high medium low optional">critical</enumProperty>
     <enumProperty name="urgency" category="priority" tooltip="urgency" choices="tbd high medium low">high</enumProperty>
-    <enumProperty name="status" category="priority" tooltip="status" choices="tbd draft awaiting-qa awaiting-validation validated">draft</enumProperty>
-    <enumProperty name="stability" category="priority" tooltip="stability" choices="tbd low medium high">low</enumProperty>
+    <enumProperty name="status" category="priority" tooltip="status" choices="tbd draft awaiting-qa awaiting-validation validated">validated</enumProperty>
+    <enumProperty name="stability" category="priority" tooltip="stability" choices="tbd low medium high">medium</enumProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement" traceType=":Proteus-dependency">
       <trace target="stLxjEexRzWr" traceType=":Proteus-dependency"/>
       <trace target="m5uxTYyfhoML" traceType=":Proteus-dependency"/>

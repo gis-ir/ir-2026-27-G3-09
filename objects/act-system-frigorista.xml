@@ -17,7 +17,7 @@
     </traceProperty>
     <markdownProperty name="description" category="detail"><![CDATA[**Tipo de actor:** Humano (Soporte Técnico de Refrigeración).
 
-**Canal de interacción:** Módulo de mantenimiento del panel web / dispositivo móvil técnico para recepción de avisos de averías en arcones congeladores y registro de diagnósticos.
+**Canal de interacción:** Módulo de incidencias del panel web, con perfil técnico restringido, para la recepción de avisos de averías en arcones congeladores y registro de diagnósticos.
 
 **Descripción:**
 Técnico frigorista especializado responsable del mantenimiento de las cámaras frigoríficas de la fábrica y de la asistencia técnica de los arcones congeladores cedidos en los locales de los clientes.

@@ -9,7 +9,7 @@
     <markdownProperty name="text" category="detail"><![CDATA[Los requisitos de integración son las especificaciones técnicas que definen cómo un nuevo sistema de software debe conectarse, comunicarse y compartir datos con otros sistemas, aplicaciones, hardware o servicios externos existentes. 
 Su objetivo es garantizar que diferentes plataformas puedan interactuar y funcionar juntas sin problemas. En el contexto del desarrollo de software, estos requisitos detallan los protocolos, interfaces (APIs) y formatos de datos necesarios para realizar tareas como conectarse a dispositivos físicos (como impresoras térmicas o sensores GPS), sincronizarse con pasarelas de pago, o importar y exportar información hacia otras herramientas (como hojas de cálculo de Excel o programas de contabilidad).
 
-Los requisitos de este apartado se han especificado como requisitos generales (prefijo RQG) porque tienen el mismo nivel de detalle que los del apartado 6.1; por eso continúan su numeración (RQG-017 a RQG-020). Cada uno va precedido de la historia de usuario (HU) de la que procede. ]]></markdownProperty>
+Los requisitos de este apartado se han especificado como requisitos generales (prefijo RQG) porque tienen el mismo nivel de detalle que los del apartado 6.1; por eso continúan su numeración (RQG-017 a RQG-023). Cada uno va precedido de la historia de usuario (HU) de la que procede. ]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency"/>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>

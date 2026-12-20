@@ -23,7 +23,7 @@
     </traceProperty>
     <markdownProperty name="description" category="detail"><![CDATA[**Tipo de actor:** No humano (Sistema central de información).
 
-**Canal de interacción:** Servicios y APIs del sistema central, bases de datos, aplicaciones web y móvil, dispositivos conectados y servicios externos de geolocalización y pagos.
+**Canal de interacción:** Servicios y APIs del sistema central, bases de datos, aplicaciones web y móvil, dispositivos conectados (localización GPS e impresoras térmicas) y servicios externos de notificaciones push, cartografía, software contable y VERI\*FACTU de la AEAT.
 
 **Descripción:**
 Núcleo orquestador de la plataforma de Hielos Mairena. Ejecuta de forma automatizada las reglas de negocio y coordina la información y los procesos entre los usuarios, las aplicaciones y los subsistemas de la empresa.

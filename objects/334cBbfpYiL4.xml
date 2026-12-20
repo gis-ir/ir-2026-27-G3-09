@@ -22,7 +22,10 @@
 | Integración con impresoras térmicas | RQG-017, RQNF-015, REST-002 |
 | Servicios de geolocalización (GPS) | RQG-018, REST-004 |
 | Módulo ofimático (Excel / CSV) | RQG-019, REST-005 |
-| API de software contable (ERP) | RQG-020, REST-005, RQNF-017 |]]></markdownProperty>
+| API de software contable (ERP) | RQG-020, REST-005, RQNF-017 |
+| Servicio de notificaciones push | RQG-021 |
+| Servicio de cartografía y cálculo de rutas | RQG-022 |
+| Servicio VERI\*FACTU de la AEAT | RQG-023, REST-006 |]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency"/>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
