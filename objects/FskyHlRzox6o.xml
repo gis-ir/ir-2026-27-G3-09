@@ -3,7 +3,7 @@
   <properties>
     <stringProperty name=":Proteus-name" category="general"><![CDATA[applied_sack_rate]]></stringProperty>
     <stringProperty name="type" category="general"><![CDATA[Float]]></stringProperty>
-    <markdownProperty name="description" category="detail"><![CDATA[Precio por saco aplicado al cliente mientras dura la cesión, para cualquier tipo de hielo.]]></markdownProperty>
+    <markdownProperty name="description" category="detail"><![CDATA[Suplemento por saco que se suma al precio base de cada tipo de hielo mientras dura la cesión.]]></markdownProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
   <children/>
