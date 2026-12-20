@@ -8,14 +8,13 @@ sequenceDiagram
     App->>Sistema: Solicita datos del pedido
     Sistema-->>App: Devuelve detalle, total y forma de pago
     Repartidor->>App: Registra cantidades entregadas
-    App->>Sistema: Marca parada como entregada
     App->>Cliente: Solicita firma de recepción
 
     opt Cliente confirma recepción
         Cliente-->>App: Firma conformidad de entrega
         Repartidor->>App: Registra forma de pago e importe
-        App->>Sistema: Envía firma y datos de cobro
-        Sistema->>Sistema: Actualiza cobro y genera datos del ticket
+        App->>Sistema: Envía entrega, firma y datos de cobro
+        Sistema->>Sistema: Marca parada como entregada, actualiza cobro y genera ticket
         Sistema-->>App: Confirma entrega y devuelve ticket
-        App-->>Cliente: Emite comprobante de entrega
+        App-->>Cliente: Emite copia del ticket de entrega
     end

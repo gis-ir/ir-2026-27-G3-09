@@ -12,7 +12,7 @@
 
 **Operaciones:**
 
-- `reportVehicleIssue(vehicleId, issueType, description, coords): VehicleIssue` — Registra la avería de un vehículo, con su tipo (mecánica o del sistema de frío, *VehicleIssueType*) y su ubicación, y avisa al equipo de soporte y a la oficina (RQF-013).
+- `reportVehicleIssue(vehicleId, issueType, description, coords): VehicleIssue` — Registra la avería de un vehículo, con su tipo (mecánica o del sistema de frío, *VehicleIssueType*) y su ubicación, y avisa al mecánico de flota y a la oficina (RQF-013).
 - `reportFreezerIssue(serialNumber, description, urgency, preferredVisitTime): FreezerIssue` — Registra la avería de un arcón cedido, con su urgencia y el horario de visita preferido (opcional), notificada por el cliente desde el portal, por el gestor desde el panel web o por el repartidor desde la app (RQF-019).
 - `assignReplacementVehicle(issueId, vehicleId, transferPoint, eta): void` — Asigna un camión de sustitución, indicando el punto de trasvase y la hora estimada, e informa al repartidor afectado (RQF-014).
 - `updateIssueStatus(issueId, status, diagnosis): Issue` — Cambia el estado de la incidencia y registra el diagnóstico del técnico. Al resolver una avería de arcón se coordina, si es necesario, su sustitución (RQF-020).

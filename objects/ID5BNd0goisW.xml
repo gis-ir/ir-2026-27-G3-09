@@ -17,9 +17,6 @@
     <enumProperty name="status" category="priority" tooltip="status" choices="tbd draft awaiting-qa awaiting-validation validated">validated</enumProperty>
     <enumProperty name="stability" category="priority" tooltip="stability" choices="tbd low medium high">medium</enumProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement general-requirement software-requirement" traceType=":Proteus-dependency">
-      <trace target="pc8cxr3oi7pp" traceType=":Proteus-dependency"/>
-      <trace target="qFGCemSKKFSV" traceType=":Proteus-dependency"/>
-      <trace target="GqJvPfF6dXAP" traceType=":Proteus-dependency"/>
       <trace target="BAEH4aabuxeF" traceType=":Proteus-dependency"/>
       <trace target="0F7jouu4aIle" traceType=":Proteus-dependency"/>
       <trace target="ptoz5CebMGRy" traceType=":Proteus-dependency"/>

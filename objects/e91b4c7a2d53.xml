@@ -8,9 +8,9 @@
     <traceProperty name="sources" category="general" acceptedTargets="stakeholder" traceType=":Proteus-information-source"/>
     <markdownProperty name="text" category="detail"><![CDATA[**Registro de pedidos.** El pedido puede registrarse desde el portal de clientes o desde el panel administrativo:
 
-1. Desde el portal, el cliente envía las cantidades solicitadas y la forma de pago.
-2. El portal solicita al sistema central el registro del pedido; el sistema calcula la tarifa y el importe total.
-3. El sistema devuelve al cliente el comprobante y la información de seguimiento.
+1. Desde el portal, el cliente envía las cantidades solicitadas, indica si el pedido es ordinario o urgente y elige la forma de pago.
+2. El portal solicita al sistema central el registro del pedido; el sistema calcula la tarifa y el importe total, y registra el pedido.
+3. Una vez calculado y registrado, el sistema devuelve al cliente el comprobante y la información de seguimiento, y notifica el nuevo pedido al panel web de administración.
 4. Si el pedido se recibe desde la oficina, el Gestor de Administración y Tráfico lo introduce en el panel web y solicita su registro.
 5. El sistema confirma el alta del pedido y lo deja listo para planificar.
 6. Si es necesario, el gestor lo marca como urgente y el sistema actualiza su prioridad.]]></markdownProperty>

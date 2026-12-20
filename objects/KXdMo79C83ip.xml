@@ -12,7 +12,7 @@
 2. El sistema central consulta la posición GPS y el stock a bordo de la flota activa para evaluar la viabilidad del rebalanceo.
 3. Si existe un repartidor disponible en ruta, el sistema selecciona al más adecuado por menor desvío y lo propone en el panel web; el Gestor de Administración y Tráfico confirma la asignación o elige otro repartidor, y el sistema envía la parada urgente con la ruta recalculada a la aplicación móvil del repartidor asignado.
 4. El repartidor acepta el desvío, el sistema inserta la parada prioritaria y actualiza la navegación hacia el cliente.
-5. El repartidor realiza la entrega urgente, recoge la firma del cliente, registra el cobro aplicando la tarifa ordinaria (REGN-002) y entrega el ticket por duplicado.
+5. El repartidor realiza la entrega urgente, recoge la firma del cliente, registra el cobro aplicando la tarifa ordinaria (REGN-002) e imprime el ticket en dos copias (una para el cliente y otra para la empresa).
 6. El sistema notifica el cierre de la entrega urgente al panel web de administración, actualiza el estado y el albarán en el portal de clientes y restaura la navegación habitual del repartidor.
 7. Si ningún vehículo dispone de capacidad o margen horario, el sistema alerta al panel web de administración y el gestor puede asignar un vehículo de refuerzo para crear una ruta urgente dedicada. Si no lo asigna, el sistema informa al cliente y deja el pedido pendiente para la planificación ordinaria.]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency"/>

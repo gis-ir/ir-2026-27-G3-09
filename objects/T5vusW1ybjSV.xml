@@ -8,7 +8,7 @@
     <traceProperty name="sources" category="general" acceptedTargets="stakeholder" traceType=":Proteus-information-source"/>
     <markdownProperty name="text" category="detail"><![CDATA[**Descripción:** Servicio externo de mapas que permite convertir direcciones en coordenadas, calcular distancias y tiempos de viaje entre paradas y mostrar el mapa de la flota.
 
-**Consumidor:** Sistema Central (generación del borrador de planificación en SRV-003 y evaluación de pedidos urgentes en SRV-004) y Panel Web Centralizado (mapa de la flota en tiempo real).
+**Consumidor:** Sistema Central (generación del borrador de planificación en SRV-003, evaluación de pedidos urgentes en SRV-004 y suministro de teselas cartográficas para el mapa de flota del Panel Web Centralizado).
 
 **Operaciones utilizadas:** `geocode(address)` para obtener las coordenadas del local de cada cliente, `calculateRoute(origin, stops)` para estimar la distancia y la hora de llegada a cada parada, y `getMapTiles(area, zoom)` para dibujar el mapa en el panel.
 

@@ -1,0 +1,26 @@
+sequenceDiagram
+    actor Cliente as Cliente
+    participant Portal as Portal de Clientes
+    actor Gestor as Gestor Administrador
+    participant PanelAdmin as Panel Web (Admin)
+    participant Sistema as Sistema Central
+
+    alt Pedido desde portal de clientes
+        Cliente->>Portal: Envía cantidades, urgencia y forma de pago
+        Portal->>Sistema: Solicita registro de pedido
+        Sistema->>Sistema: Calcula tarifa y total del pedido
+        Sistema->>Sistema: Registra pedido listo para planificar
+        Sistema-->>Portal: Envía comprobante y seguimiento
+        Sistema-->>PanelAdmin: Notifica nuevo pedido registrado
+    else Pedido desde oficina
+        Gestor->>PanelAdmin: Introduce pedido del cliente
+        PanelAdmin->>Sistema: Solicita registro de pedido
+        Sistema->>Sistema: Calcula tarifa y total del pedido
+        Sistema->>Sistema: Registra pedido
+        Sistema-->>PanelAdmin: Muestra pedido registrado
+        opt Marcar como urgente
+            Gestor->>PanelAdmin: Marca pedido como urgente
+            PanelAdmin->>Sistema: Actualiza prioridad urgente
+        end
+        Sistema-->>PanelAdmin: Confirma pedido listo para planificar
+    end

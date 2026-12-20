@@ -43,7 +43,7 @@ sequenceDiagram
         App->>Sistema: Actualiza contrato y equipo
     end
 
-    Sistema->>PanelFrigo: Cierra incidencia como resuelta
-    PanelFrigo-->>Sistema: Registra cierre de incidencia
-    Sistema-->>PanelAdmin: Notifica incidencia resuelta
+    Gestor->>PanelAdmin: Actualiza estado del arcón y cierra incidencia
+    PanelAdmin->>Sistema: Registra cierre de incidencia
+    Sistema-->>PanelFrigo: Notifica incidencia resuelta
     Gestor-->>Cliente: Informa de la resolución
