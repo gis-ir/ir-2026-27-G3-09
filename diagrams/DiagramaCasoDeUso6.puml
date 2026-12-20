@@ -68,7 +68,7 @@ UC_MAIN  ..> UC_CIERRE : <<include>>\n(paso 7)
 ' --- Extends: escenarios según diagnóstico técnico ---
 UC_REP   ..> UC_MAIN   : <<extend>>\n(paso 4: reparable in situ)
 UC_SUST  ..> UC_MAIN   : <<extend>>\n(paso 4: avería grave / sustitución)
-UC_VINC  ..> UC_SUST   : <<include>>\n(paso 6: mantiene tarifa)
+UC_SUST  ..> UC_VINC   : <<include>>\n(paso 6: mantiene tarifa)
 
 legend right
   |<#FFE3E3>| Actor |

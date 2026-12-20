@@ -13,7 +13,7 @@
 3. El sistema notifica la avería al frigorista; este acepta la intervención y actualiza el estado a revisión.
 4. Si el arcón puede repararse en el local, el frigorista registra la reparación y confirma que vuelve a estar operativo.
 5. Si se requiere una sustitución, el frigorista informa al sistema y el gestor asigna el arcón de reemplazo y el repartidor que lo llevará; el repartidor entrega el arcón nuevo, retira el averiado y confirma la instalación desde la aplicación móvil.
-6. El sistema actualiza el contrato y el equipo, cierra la incidencia como resuelta y notifica el resultado al gestor y al cliente.]]></markdownProperty>
+6. El sistema actualiza el contrato y el equipo y notifica al Gestor de Administración y Tráfico, quien actualiza el estado del arcón en el panel web, cierra la incidencia como resuelta e informa al cliente.]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency"/>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>

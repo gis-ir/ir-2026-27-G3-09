@@ -63,7 +63,7 @@ UC_MAIN ..> UC_PRON   : <<include>>\n(pasos 4 y 6)
 
 ' --- Extends: escenarios alternativos ---
 UC_RECH ..> UC_MAIN : <<extend>>\n(paso 4: no viable)
-UC_NOT  ..> UC_RECH : <<include>>
+UC_RECH ..> UC_NOT : <<include>>
 
 legend right
   |<#FFE3E3>| Actor |

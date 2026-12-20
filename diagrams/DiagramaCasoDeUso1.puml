@@ -49,11 +49,11 @@ rectangle "Sistema de Planificación y Distribución Habitual" {
   usecase "⑥ Finalizar ruta y\nregistrar retorno a sede" as UC_FIN
 
   UC_PLAN ..> UC_RUTA : <<include>>\n(dispara el CU)
-  UC_RUTA ..> UC_CARGA : <<include>>\n(paso 2)
-  UC_RUTA ..> UC_ENTREGA : <<include>>\n(paso 4)
-  UC_ENTREGA ..> UC_TICKET : <<include>>\n(paso 5)
+  UC_RUTA ..> UC_CARGA : <<include>>\n(pasos 3 y 4)
+  UC_RUTA ..> UC_ENTREGA : <<include>>\n(paso 7)
+  UC_ENTREGA ..> UC_TICKET : <<include>>\n(paso 7)
   UC_DESVIO ..> UC_RUTA : <<extend>>\n(imprevisto en ruta)
-  UC_RUTA ..> UC_FIN : <<include>>\n(paso 7)
+  UC_RUTA ..> UC_FIN : <<include>>\n(paso 8)
 }
 
 Gestor --> UC_PLAN : ① valida y publica\nhoja de ruta
