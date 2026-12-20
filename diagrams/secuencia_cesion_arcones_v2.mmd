@@ -1,0 +1,18 @@
+sequenceDiagram
+    actor Gestor as Gestor Administrador
+    participant PanelAdmin as Panel Web (Admin)
+    participant Sistema as Sistema Central
+    participant App as App Repartidor Móvil
+    actor Repartidor as Repartidor
+    actor Cliente as Cliente
+
+    Gestor->>PanelAdmin: Registra cesión, tarifa y mínimo mensual
+    PanelAdmin->>Sistema: Solicita alta de cesión de arcón
+    Sistema-->>PanelAdmin: Confirma contrato y orden de instalación
+    Sistema-->>App: Envía orden de instalación
+    Repartidor->>Cliente: Instala el arcón en el local
+    Repartidor->>App: Confirma instalación en el local
+    App->>Sistema: Registra instalación completada
+    Sistema->>Sistema: Pasa el arcón a estado cedido
+    Sistema-->>PanelAdmin: Notifica instalación completada
+    Sistema-->>Cliente: Confirma arcón asignado

@@ -2,7 +2,7 @@
 <object id="w684uaiuxs9T" classes="specific-data" acceptedChildren=":Proteus-none" acceptedParents="information-requirement">
   <properties>
     <stringProperty name=":Proteus-name" category="general"><![CDATA[tarifaAsociada]]></stringProperty>
-    <markdownProperty name="description" category="general"><![CDATA[Precio por saco aplicado al cliente mientras tiene el arcón cedido, para cualquier tipo de hielo (REGN-007).]]></markdownProperty>
+    <markdownProperty name="description" category="general"><![CDATA[Suplemento por saco que se suma a la tarifa de cada tipo de hielo (RQI-004) mientras el cliente tiene el arcón cedido (REGN-001, REGN-007).]]></markdownProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
   <children/>

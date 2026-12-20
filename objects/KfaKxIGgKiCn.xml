@@ -13,8 +13,9 @@
 **Operaciones:**
 
 - `calculateCashClosing(driverId, date): DigitalCashClosing` — Calcula los totales esperados de la jornada por forma de pago a partir de las entregas registradas y del stock inicial (RQF-010).
-- `submitCashCount(closingId, countedCash, remainingStock, reason): DigitalCashClosing` — Registra el efectivo contado y los sacos sobrantes. Si no coinciden con lo esperado, exige un motivo del descuadre (RQF-011).
-- `validateSettlement(closingId): void` — El gestor valida la liquidación y se bloquea la jornada (RQF-012, REGN-010). Tras validarla, los datos se envían al ERP (SC-003).
+- `submitCashCount(closingId, countedCash, remainingStock, reason): DigitalCashClosing` — Registra el efectivo contado y los sacos sobrantes. Si no coinciden con lo esperado, exige un motivo del descuadre (RQF-011). Al confirmar el repartidor el resumen, la jornada queda bloqueada (RQF-012).
+- `validateSettlement(closingId): void` — El gestor valida la liquidación de una jornada ya bloqueada (RQF-012, REGN-010). Tras validarla, los datos se envían al ERP (SC-003).
+- `rejectSettlement(closingId, observation): void` — El gestor rechaza la liquidación indicando la diferencia detectada; el cierre queda pendiente de revisión con su observación (CU-003).
 - `issueMonthlyInvoice(customerId, month): Invoice` — Emite la factura mensual de un cliente con cuenta abierta (RQF-021, REGN-009). El registro de facturación se envía a la AEAT mediante SC-006 (REST-006).
 - `getInvoices(customerId, from, to): List<Invoice>` — Consulta los albaranes y facturas de un cliente en un periodo (RQF-027).
 - `syncWithERP(from, to): SyncResult` — Fuerza el envío al software contable de los cierres y facturas pendientes de un periodo (RQG-020).

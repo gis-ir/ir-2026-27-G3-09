@@ -17,7 +17,7 @@
 - `confirmInstallation(serialNumber, driverId): void` — Confirma desde la app que el arcón se ha instalado en el local del cliente.
 - `withdrawFreezer(serialNumber, reason): void` — Finaliza la cesión, retira el arcón y actualiza la tarifa del cliente (RQF-016).
 - `getFreezers(filter): List<Freezer>` — Consulta los arcones y su estado. Un cliente solo obtiene el arcón de su establecimiento (RQF-018, RQF-028).
-- `getConsumptionAlerts(): List<ConsumptionAlert>` — Devuelve los clientes con arcón cuyo consumo está por debajo del mínimo acordado o que no han hecho pedidos recientemente (RQF-017, CON-003).
+- `getConsumptionAlerts(): List<ConsumptionAlert>` — Devuelve los clientes con arcón cuyo consumo está por debajo del mínimo acordado o que llevan 30 días naturales sin hacer pedidos (RQF-017, CON-003).
 
 **Requisitos relacionados:** CU-005, RQF-015, RQF-016, RQF-017, RQF-018, RQF-028, CON-003.]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency">

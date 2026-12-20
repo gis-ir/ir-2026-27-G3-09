@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="aOr8Totl2VcJ" classes="attribute" acceptedChildren=":Proteus-none" acceptedParents="entity-class association">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[/total]]></stringProperty>
+    <stringProperty name="type" category="general"><![CDATA[Float]]></stringProperty>
+    <markdownProperty name="description" category="detail"><![CDATA[Importe del pedido (derivado de la suma de sack_quantity por unit_price de sus líneas).]]></markdownProperty>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children/>
+</object>

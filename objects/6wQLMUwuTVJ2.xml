@@ -16,19 +16,27 @@
 
 - **CSV:** Comma-Separated Values. Formato de fichero de texto para datos tabulares, empleado en la importación y exportación de información con hojas de cálculo.
 
+- **DAS:** Documento de Análisis del Sistema. Documento que describe la solución propuesta a partir de los requisitos recogidos en el ERS.
+
 - **ERP:** Enterprise Resource Planning. Programa de gestión empresarial; en el proyecto se refiere al software contable que utiliza la oficina de Hielos Mairena.
 
 - **ERS:** Especificación de Requisitos del Sistema. Documento que recoge y organiza la información del sistema, sus necesidades y los requisitos que deberá satisfacer.
 
 - **ESC/POS:** Juego de comandos estándar para impresoras térmicas de tickets, utilizado por la aplicación móvil para imprimir los tickets de entrega.
 
+- **FIFO:** First In, First Out (primero en entrar, primero en salir). Criterio por el que los lotes de hielo más antiguos salen antes de la cámara.
+
 - **GPS:** Global Positioning System. Sistema de posicionamiento utilizado para obtener la ubicación geográfica de un dispositivo o vehículo. En el proyecto se contempla su uso para apoyar la localización de los vehículos de reparto y la gestión de incidencias.
+
+- **HTTPS:** Hypertext Transfer Protocol Secure. Protocolo de comunicación web cifrado que protege los datos en tránsito.
 
 - **ID:** Identifier (identificador). Código que permite identificar de manera diferenciada un elemento del sistema, como un congelador o un arcón.
 
 - **OBD:** On-Board Diagnostics. Dispositivo telemático que se conecta al vehículo para obtener datos de localización o de funcionamiento; el sistema no lo requiere.
 
 - **RGPD:** Reglamento General de Protección de Datos. Normativa europea que regula el tratamiento de los datos personales que gestiona el sistema.
+
+- **TLS:** Transport Layer Security. Protocolo de cifrado en el que se apoya HTTPS.
 
 - **To-Be:** Situación futura u objetivo. Expresión utilizada para describir los procesos de negocio previstos tras la implantación del sistema.
 

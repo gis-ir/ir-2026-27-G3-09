@@ -11,7 +11,7 @@
     <stringProperty name="version" category="general"><![CDATA[1.0]]></stringProperty>
     <traceProperty name="authors" category="general" acceptedTargets="stakeholder" traceType=":Proteus-author"/>
     <traceProperty name="sources" category="general" acceptedTargets="stakeholder" traceType=":Proteus-information-source"/>
-    <markdownProperty name="description" category="detail"><![CDATA[El sistema deberá avisar al gestor cuando un arcón cedido muestre inactividad prolongada o un consumo inferior al mínimo fijado en su cesión (REGN-014), dejando en su mano la decisión de retirarlo.]]></markdownProperty>
+    <markdownProperty name="description" category="detail"><![CDATA[El sistema deberá avisar al gestor cuando el cliente de un arcón cedido lleve 30 días naturales sin hacer pedidos, contados desde el último pedido o, si no hay ninguno, desde el inicio de la cesión, o cuando tenga un consumo inferior al mínimo fijado en su cesión (REGN-014), dejando en su mano la decisión de retirarlo.]]></markdownProperty>
     <enumProperty name="importance" category="priority" tooltip="importance" choices="tbd critical high medium low optional">medium</enumProperty>
     <enumProperty name="urgency" category="priority" tooltip="urgency" choices="tbd high medium low">medium</enumProperty>
     <enumProperty name="status" category="priority" tooltip="status" choices="tbd draft awaiting-qa awaiting-validation validated">validated</enumProperty>
@@ -21,6 +21,7 @@
       <trace target="LfWA2wKg466e" traceType=":Proteus-dependency"/>
       <trace target="YL9Uxq3QcmDT" traceType=":Proteus-dependency"/>
       <trace target="SdaHSzzpXEs6" traceType=":Proteus-dependency"/>
+      <trace target="FkVQhNckpCE6" traceType=":Proteus-dependency"/>
     </traceProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
