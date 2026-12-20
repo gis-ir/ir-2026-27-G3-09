@@ -9,7 +9,10 @@
     <markdownProperty name="text" category="detail"><![CDATA[- Integración con Impresoras Térmicas (Bluetooth): Conexión desde la app móvil mediante comandos para la impresión inmediata de tickets y recibos en papel a pie de cliente. 
 - Servicios de Geolocalización (GPS): Captura continua de coordenadas de los dispositivos móviles para la monitorización de camiones en tiempo real.
 - Módulo Ofimático (Excel / CSV): Utilidades de importación para el censo histórico de clientes y arcones, y exportación de liquidaciones y facturaciones. 
-- API de Software Contable (ERP): Pasarela de comunicación automática para el envío consolidado de cierres de caja y facturación de cuentas abiertas, evitando la duplicidad de asientos en la oficina.]]></markdownProperty>
+- API de Software Contable (ERP): Pasarela de comunicación automática para el envío consolidado de cierres de caja y facturación de cuentas abiertas, evitando la duplicidad de asientos en la oficina.
+- Servicio de Notificaciones Push: Envío de avisos inmediatos a la app móvil (paradas urgentes, camión de sustitución, órdenes de instalación de arcones) y al personal de soporte (RQG-021).
+- Servicio de Cartografía y Cálculo de Rutas: Obtención de coordenadas a partir de las direcciones de los clientes, cálculo de distancias y tiempos de llegada entre paradas y visualización del mapa de la flota en el panel web (RQG-022).
+- Servicio VERI\*FACTU de la AEAT: Remisión a la Agencia Tributaria de los registros de los tickets y facturas emitidos, conforme a la normativa de sistemas de facturación verificables (RQG-023, REST-006).]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency"/>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
