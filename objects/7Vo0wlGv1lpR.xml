@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="7Vo0wlGv1lpR" classes="specific-data" acceptedChildren=":Proteus-none" acceptedParents="information-requirement">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[efectivoCalculado]]></stringProperty>
+    <markdownProperty name="description" category="general"><![CDATA[Efectivo que el repartidor debería haber cobrado (derivado de los pedidos del día pagados en efectivo).]]></markdownProperty>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children/>
+</object>

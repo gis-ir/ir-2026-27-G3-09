@@ -10,16 +10,9 @@
 
 | Requisito de información | Datos sin reflejo en el modelo |
 |---|---|
-| RQI-001 Clientes | tipoDeCliente, repartidorHabitual |
-| RQI-002 Empleados | rol de Gestor de Administración y Tráfico, disponibilidad |
-| RQI-003 Tipos de hielo | sacosPorPalé |
-| RQI-006 Rutas de reparto | estadoDeLaPlanificación, rutaRecalculada |
-| RQI-007 Vehículos | capacidadRemanente |
-| RQI-010 Cierres diarios | descuadre, validadoPor, fechaDeValidación |
-| RQI-011 Incidencias | diagnóstico, resolución |
-| RQI-014 Facturas | Todo el requisito: no hay clase de factura |
+| RQI-001 Clientes | repartidorHabitual: es derivado, se obtiene de las rutas en las que se han entregado los pedidos del cliente |
 
-El resto de los requisitos de información (RQI-004, RQI-005, RQI-008, RQI-009, RQI-012, RQI-013 y RQI-015) quedan cubiertos por completo.]]></markdownProperty>
+El resto de los requisitos de información (RQI-002 a RQI-014) quedan cubiertos por completo. Los datos derivados aparecen en el modelo como atributos precedidos de «/» o se obtienen de sus asociaciones, como el repartidor asignado a un pedido (por su parada y su ruta) o el estado de validación de un cierre (por la asociación `validates`).]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency"/>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>

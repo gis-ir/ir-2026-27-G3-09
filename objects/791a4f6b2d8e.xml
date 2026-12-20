@@ -11,7 +11,7 @@
 1. El sistema central compara periódicamente el consumo registrado con el mínimo mensual establecido.
 2. Si el consumo no está por debajo del mínimo, la revisión se considera correcta y no se genera una alerta.
 3. Si el consumo queda por debajo del mínimo, el sistema envía una alerta al panel web de administración.
-4. El gestor administrador contacta con el cliente para consultar el motivo y recibe su explicación.
+4. El Gestor de Administración y Tráfico contacta con el cliente para consultar el motivo y recibe su explicación.
 5. El gestor registra la decisión y cierra la alerta; el sistema actualiza su estado y conserva el resultado de la revisión.]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency"/>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>

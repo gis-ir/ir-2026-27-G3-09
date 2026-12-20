@@ -52,8 +52,10 @@ rectangle "Sistema de Gestión y Mantenimiento de Arcones" {
 }
 
 ' --- Asociaciones actor ↔ CU ---
-CLI --> UC_NOTIF
-GAT --> UC_MAIN : ① registra aviso\n⑤ coordina sustitución\n⑦ cierra orden en panel web
+CLI --> UC_NOTIF : ① desde el portal
+GAT --> UC_NOTIF
+REP --> UC_NOTIF : ① desde la app móvil
+GAT --> UC_MAIN : ① registra avisos telefónicos\n⑤ coordina sustitución\n⑦ cierra orden en panel web
 TEC --> UC_DIAG : ③ recibe notificación\n④ inspecciona y diagnostica\n⑤ efectúa reparación in situ
 REP --> UC_SUST : ⑤ entrega arcón nuevo\ny retira equipo averiado
 

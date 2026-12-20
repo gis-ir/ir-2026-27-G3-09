@@ -9,5 +9,7 @@
     <markdownProperty name="description" category="general" tooltip="actor-action-description"><![CDATA[concluye sus entregas de ruta y selecciona en la aplicación móvil la opción de realizar el arqueo y cierre diario de caja]]></markdownProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
-  <children/>
+  <children>
+    <child id="NrFFRQKWpi42"/>
+  </children>
 </object>

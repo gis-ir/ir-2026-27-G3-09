@@ -2,7 +2,7 @@
 <object id="Zt7nhs4xUro7" classes="specific-data" acceptedChildren=":Proteus-none" acceptedParents="information-requirement">
   <properties>
     <stringProperty name=":Proteus-name" category="general"><![CDATA[totalTarjeta]]></stringProperty>
-    <markdownProperty name="description" category="general"><![CDATA[Total con tarjeta de la jornada.]]></markdownProperty>
+    <markdownProperty name="description" category="general"><![CDATA[Total cobrado con tarjeta en la jornada (derivado de los pedidos del día pagados con tarjeta; no se arquea).]]></markdownProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
   <children/>

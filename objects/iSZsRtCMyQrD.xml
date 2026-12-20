@@ -12,11 +12,12 @@
 
 **Operaciones:**
 
-- `login(email, credentials): Session` — Valida las credenciales y devuelve una sesión con el *token* de acceso, el rol del usuario y su fecha de caducidad. Tras varios intentos fallidos consecutivos la cuenta se bloquea temporalmente.
+- `login(email, credentials): Session` — Valida las credenciales y devuelve una sesión con el *token* de acceso, el rol del usuario y su fecha de caducidad. Tras varios intentos fallidos consecutivos la cuenta se bloquea temporalmente (RQF-031).
 - `logout(token): void` — Invalida la sesión indicada.
-- `getProfile(token): User` — Devuelve los datos del usuario autenticado (nombre, correo, teléfono y rol) para que la aplicación cliente muestre solo las opciones que le corresponden.
+- `getProfile(token): User` — Devuelve los datos del usuario autenticado (nombre, correo, teléfono y rol) para que la aplicación cliente muestre solo las opciones que le corresponden (RQF-031).
+- `saveUser(user, active): User` — El gestor da de alta, modifica o desactiva un usuario, sea empleado o cliente del portal; su rol viene dado por su tipo de usuario (RQF-032).
 
-**Requisitos relacionados:** RQNF-016, RQNF-017, RQNF-018.]]></markdownProperty>
+**Requisitos relacionados:** RQF-031, RQF-032, RQNF-016, RQNF-017, RQNF-018.]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency">
       <trace target="DfbefscmKFUc" traceType=":Proteus-dependency"/>
       <trace target="VLb1oSRyJsUV" traceType=":Proteus-dependency"/>

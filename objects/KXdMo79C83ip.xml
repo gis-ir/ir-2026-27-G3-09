@@ -8,9 +8,9 @@
     <traceProperty name="sources" category="general" acceptedTargets="stakeholder" traceType=":Proteus-information-source"/>
     <markdownProperty name="text" category="detail"><![CDATA[**Rebalanceo dinámico de rutas y entregas urgentes.** La secuencia modela la atención de un pedido urgente mediante el desvío en tiempo real de un vehículo en ruta o el envío de un refuerzo:
 
-1. El cliente puede solicitar el pedido urgente desde el portal de clientes —que lo registra en el sistema central, devuelve el comprobante de seguimiento y avisa al panel administrativo— o por teléfono a la oficina, donde el gestor administrador lo introduce en el panel web y solicita la asignación urgente en ruta.
+1. El cliente puede solicitar el pedido urgente desde el portal de clientes —que lo registra en el sistema central, devuelve el comprobante de seguimiento y avisa al panel administrativo— o por teléfono a la oficina, donde el Gestor de Administración y Tráfico lo introduce en el panel web y solicita la asignación urgente en ruta.
 2. El sistema central consulta la posición GPS y el stock a bordo de la flota activa para evaluar la viabilidad del rebalanceo.
-3. Si existe un repartidor disponible en ruta, el sistema selecciona al más adecuado por menor desvío y envía la parada urgente con la ruta recalculada a su aplicación móvil.
+3. Si existe un repartidor disponible en ruta, el sistema selecciona al más adecuado por menor desvío y lo propone en el panel web; el Gestor de Administración y Tráfico confirma la asignación o elige otro repartidor, y el sistema envía la parada urgente con la ruta recalculada a la aplicación móvil del repartidor asignado.
 4. El repartidor acepta el desvío, el sistema inserta la parada prioritaria y actualiza la navegación hacia el cliente.
 5. El repartidor realiza la entrega urgente, recoge la firma del cliente, registra el cobro aplicando la tarifa ordinaria (REGN-002) y entrega el ticket por duplicado.
 6. El sistema notifica el cierre de la entrega urgente al panel web de administración, actualiza el estado y el albarán en el portal de clientes y restaura la navegación habitual del repartidor.

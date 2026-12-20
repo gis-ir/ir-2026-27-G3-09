@@ -31,11 +31,12 @@ Personal de administración y control logístico encargado de la supervisión ge
 **Responsabilidades en el sistema:**
 
 - Planificar, validar y publicar la asignación diaria de rutas y camiones para cada repartidor de la plantilla.
-- Gestionar la asignación de pedidos urgentes e imprevistos sobre la marcha, monitorizando el mapa de la flota en tiempo real y el stock disponible en cada camión.
+- Confirmar o modificar la asignación de pedidos urgentes e imprevistos que propone el sistema, monitorizando el mapa de la flota en tiempo real y el stock disponible en cada camión.
 - Validar las liquidaciones y arqueos de caja diarios presentados telemáticamente por los repartidores, cotejando el dinero en efectivo entregado y los cobros electrónicos.
 - Tramitar la cesión, instalación, traslado y retirada de arcones congeladores en depósito, vinculando los números de serie del equipo a la ficha del cliente.
+- Registrar los avisos de avería de arcones que los clientes comunican por teléfono.
 - Coordinar la sustitución de vehículos o arcones averiados, asignando camiones de relevo y operarios para el trasvase de la carga de hielo.
-- Supervisar el estado de inventario global en almacén y cámaras, gestionando la facturación agrupada mensual para clientes con cuenta abierta.]]></markdownProperty>
+- Registrar lotes de producción cuando sea necesario y supervisar el estado de inventario global en almacén y cámaras, gestionando la facturación agrupada mensual para clientes con cuenta abierta.]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement" traceType=":Proteus-dependency">
       <trace target="hcth8Fqv6733" traceType=":Proteus-dependency"/>
     </traceProperty>

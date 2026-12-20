@@ -32,7 +32,7 @@ Núcleo orquestador de la plataforma de Hielos Mairena. Ejecuta de forma automat
 
 - Validar identidades, contratos de cesión, autorizaciones, stock disponible y datos registrados por los usuarios.
 - Gestionar pedidos, tarifas personalizadas, inventario, rutas, entregas, cobros, cierres y liquidaciones.
-- Procesar automáticamente la asignación y el rebalanceo dinámico de rutas a partir de la ubicación GPS y la capacidad disponible.
+- Calcular automáticamente la propuesta de asignación y el rebalanceo dinámico de rutas a partir de la ubicación GPS y la capacidad disponible, que confirma el Gestor de Administración y Tráfico.
 - Monitorizar el estado de vehículos, arcones congeladores y operaciones para detectar averías, incidencias y discrepancias.
 - Generar alertas y notificaciones dirigidas a los actores humanos responsables de cada operación.
 - Persistir y proporcionar información trazable sobre pedidos, movimientos de stock, pagos, rutas e incidencias.]]></markdownProperty>

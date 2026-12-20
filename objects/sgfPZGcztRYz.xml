@@ -14,11 +14,11 @@
 
 - `getCatalog(customerId): List<IceType>` — Devuelve los tipos de hielo disponibles con el precio que corresponde al cliente, aplicando la tarifa especial si tiene un arcón cedido (REGN-007) y los descuentos por volumen (REGN-008).
 - `calculateOrderAmount(customerId, lines): Float` — Calcula el importe total de un pedido a partir de sus líneas, sin registrarlo (RQF-004).
-- `placeOrder(customerId, lines, isUrgent, paymentMethod): Order` — Registra un pedido ordinario o urgente con su forma de pago. Si es urgente, se pasa automáticamente al servicio SRV-004 para estudiar su asignación (CU-007, CU-002).
-- `getOrders(filter): List<Order>` — Lista los pedidos según estado, prioridad, cliente o fechas. Un cliente solo obtiene sus propios pedidos.
-- `getOrderTracking(orderId): OrderTracking` — Devuelve el estado actual del pedido, la ruta asignada y la hora estimada de entrega.
+- `placeOrder(customerId, lines, isUrgent, paymentMethod): Order` — Registra un pedido ordinario o urgente con su forma de pago (RQF-024). Si es urgente, se pasa automáticamente al servicio SRV-004 para estudiar su asignación (CU-007, CU-002).
+- `getOrders(filter): List<Order>` — Lista los pedidos según estado, prioridad, cliente o fechas. Un cliente solo obtiene sus propios pedidos, que el portal usa también para repetir un pedido anterior (RQF-025).
+- `getOrderTracking(orderId): OrderTracking` — Devuelve el estado actual del pedido, la ruta asignada y la hora estimada de entrega (RQF-026).
 
-**Requisitos relacionados:** CU-007, CU-002, RQF-004, REGN-007, REGN-008.]]></markdownProperty>
+**Requisitos relacionados:** CU-007, CU-002, RQF-004, RQF-024, RQF-025, RQF-026, REGN-007, REGN-008.]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency">
       <trace target="sub005-portal-pedidos" traceType=":Proteus-dependency"/>
       <trace target="HbCNDfTdE25T" traceType=":Proteus-dependency"/>

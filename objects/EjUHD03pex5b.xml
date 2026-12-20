@@ -9,5 +9,7 @@
     <markdownProperty name="description" category="general" tooltip="actor-action-description"><![CDATA[confirma en la aplicación que el equipo ha sido instalado y funciona correctamente]]></markdownProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
-  <children/>
+  <children>
+    <child id="94imv7D6PknP"/>
+  </children>
 </object>

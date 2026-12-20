@@ -8,7 +8,7 @@
     <traceProperty name="sources" category="general" acceptedTargets="stakeholder" traceType=":Proteus-information-source"/>
     <markdownProperty name="text" category="detail"><![CDATA[**Planificación de rutas.** El gestor genera y publica la planificación diaria, con la posibilidad de añadir una parada urgente:
 
-1. El gestor administrador solicita la planificación para una fecha.
+1. El Gestor de Administración y Tráfico solicita la planificación para una fecha.
 2. El sistema agrupa los pedidos, vehículos y rutas disponibles y devuelve un borrador de rutas.
 3. El gestor valida y publica las rutas; el sistema central distribuye las rutas y paradas asignadas a la aplicación del repartidor.
 4. El sistema envía al panel de fábrica la carga prevista y el personal consulta la salida de mercancía.

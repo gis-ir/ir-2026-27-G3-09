@@ -9,7 +9,7 @@
     <markdownProperty name="text" category="detail"><![CDATA[El diagrama modela cómo el sistema gestiona la cesión de un arcón congelador a un Cliente Externo. El Gestor de Administración y Tráfico inicia la cesión desde la ficha del cliente y selecciona el arcón por su número de serie. El sistema comprueba su disponibilidad, aplica la tarifa correspondiente a las condiciones de cesión, vincula el equipo al cliente y genera la orden de transporte e instalación. Una vez que el Repartidor confirma la instalación en el establecimiento, el sistema actualiza el estado del arcón a cedido y lo notifica al Gestor.
 
 
-Actores: Gestor de Admin. y Tráfico (inicia la cesión, selecciona el arcón, confirma la operación y recibe el aviso de finalización, ①②④⑦), Repartidor (entrega, instala y confirma el funcionamiento del arcón, ⑤⑥) y Cliente Externo (recibe el arcón en su establecimiento, ⑤).]]></markdownProperty>
+Actores: Gestor de Administración y Tráfico (inicia la cesión, selecciona el arcón, confirma la operación y recibe el aviso de finalización, ①②④⑦), Repartidor (entrega, instala y confirma el funcionamiento del arcón, ⑤⑥) y Cliente Externo (recibe el arcón en su establecimiento, ⑤).]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency"/>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>

@@ -9,5 +9,7 @@
     <markdownProperty name="description" category="general" tooltip="actor-action-description"><![CDATA[revisa la liquidación en el panel web, comprueba la entrega física del efectivo y valida el cierre de caja de la jornada]]></markdownProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
-  <children/>
+  <children>
+    <child id="ikay7LPVAhFW"/>
+  </children>
 </object>

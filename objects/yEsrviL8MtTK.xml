@@ -8,7 +8,7 @@
     <traceProperty name="sources" category="general" acceptedTargets="stakeholder" traceType=":Proteus-information-source"/>
     <markdownProperty name="text" category="detail"><![CDATA[El entorno software se apoya principalmente en dos herramientas informáticas principales y en canales de comunicación directos:
 
-- **SOLUCIONATEC**: Aplicación utilizada tanto en la oficina como en los móviles de los repartidores para registrar el stock cargado, anotar las ventas y emitir los tickets. No incluye funcionalidades de planificación de rutas, rebalanceo de pedidos ni seguimiento de los camiiones.
+- **SolucionaTec**: Aplicación utilizada tanto en la oficina como en los móviles de los repartidores para registrar el stock cargado, anotar las ventas y emitir los tickets. No incluye funcionalidades de planificación de rutas, rebalanceo de pedidos ni seguimiento de los camiones.
 
 - **Microsoft Excel**:  Programa utilizado por el personal para la contabilidad, el seguimiento de datos internos y el registro por número de serie de los congeladores cedidos a los clientes.
 

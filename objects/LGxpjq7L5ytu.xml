@@ -2,7 +2,7 @@
 <object id="LGxpjq7L5ytu" classes="specific-data" acceptedChildren=":Proteus-none" acceptedParents="information-requirement">
   <properties>
     <stringProperty name=":Proteus-name" category="general"><![CDATA[paradas]]></stringProperty>
-    <markdownProperty name="description" category="general"><![CDATA[Paradas de la ruta: pedido de cada parada, orden de llegada, hora estimada de entrega y si se ha entregado.]]></markdownProperty>
+    <markdownProperty name="description" category="general"><![CDATA[Paradas de la ruta: pedido de cada parada, orden de llegada, hora estimada de entrega y estado de la parada: pendiente, entregada, a reintentar al final de la ruta (el local está cerrado pero abrirá más tarde) o retirada de la ruta (el cliente no abre ese día y el pedido vuelve a planificarse otro día, RQF-023).]]></markdownProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
   <children/>

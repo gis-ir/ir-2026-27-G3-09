@@ -51,15 +51,15 @@ rectangle "Sistema de Gestión de Rutas y Entregas" {
 
 ' --- Asociaciones actor ↔ CU (con lo que ocurre en cada interacción) ---
 CLI --> UC_SOLI
-REP --> UC_MAIN : ④⑤ selecciona al mejor\nposicionado y notifica\n⑥⑦ entrega, cobra y confirma
+REP --> UC_MAIN : ⑥ recibe la nueva parada\n⑦⑧ se desvía, entrega,\ncobra y confirma
 
 ' --- Gestor: bajado para reducir ancho total del diagrama ---
-UC_MAIN -down-> GAT : ⑧ cierra la orden\ne informa (panel web)
+UC_MAIN -down-> GAT : ⑤ confirma o cambia el\nrepartidor propuesto\n⑨ recibe el cierre de la orden
 
 ' --- Includes: subflujos obligatorios / reutilizables ---
 UC_SOLI ..> UC_MAIN   : <<include>>\n(dispara el CU)
 UC_MAIN ..> UC_ESTADO : <<include>>\n(paso 3)
-UC_MAIN ..> UC_PRON   : <<include>>\n(paso 4)
+UC_MAIN ..> UC_PRON   : <<include>>\n(pasos 4 y 6)
 
 ' --- Extends: escenarios alternativos ---
 UC_RECH ..> UC_MAIN : <<extend>>\n(paso 4: no viable)

@@ -1,0 +1,49 @@
+sequenceDiagram
+    actor Cliente as Cliente
+    participant Portal as Portal de Clientes
+    actor Gestor as Gestor Administrador
+    participant PanelAdmin as Panel Web (Admin)
+    participant Sistema as Sistema Central
+    actor Frigorista as Frigorista
+    participant PanelFrigo as Panel Web (Frigorista)
+    participant App as App Repartidor Móvil
+    actor Repartidor as Repartidor
+
+    alt Aviso desde portal
+        Cliente->>Portal: Notifica avería en arcón
+        Portal->>Sistema: Registra aviso de avería
+        Sistema-->>PanelAdmin: Notifica avería registrada
+    else Aviso a oficina
+        Cliente->>Gestor: Avisa de avería en arcón (Teléfono)
+        Gestor->>PanelAdmin: Abre incidencia de arcón
+        PanelAdmin->>Sistema: Registra incidencia abierta
+    else Aviso al repartidor
+        Cliente->>Repartidor: Avisa de avería durante la entrega
+        Repartidor->>App: Registra avería del arcón
+        App->>Sistema: Registra incidencia abierta
+        Sistema-->>PanelAdmin: Notifica avería registrada
+    end
+
+    Sistema-->>PanelFrigo: Envía aviso y ubicación al frigorista
+    Frigorista->>PanelFrigo: Acepta intervención y pasa a revisión
+    PanelFrigo->>Sistema: Actualiza incidencia a en revisión
+
+    alt Reparable en el local
+        Frigorista->>PanelFrigo: Registra reparación completada
+        PanelFrigo->>Sistema: Marca arcón operativo
+    else Requiere sustitución
+        Frigorista->>PanelFrigo: Indica que requiere sustitución
+        PanelFrigo->>Sistema: Solicita gestión de reemplazo
+        Sistema-->>PanelAdmin: Notifica necesidad de sustitución
+        Gestor->>PanelAdmin: Asigna arcón de sustitución y repartidor
+        PanelAdmin->>Sistema: Registra asignación de reemplazo
+        Sistema-->>App: Envía orden de sustitución
+        Repartidor->>Cliente: Entrega arcón nuevo y retira el averiado
+        Repartidor->>App: Confirma instalación y retirada
+        App->>Sistema: Actualiza contrato y equipo
+    end
+
+    Sistema->>PanelFrigo: Cierra incidencia como resuelta
+    PanelFrigo-->>Sistema: Registra cierre de incidencia
+    Sistema-->>PanelAdmin: Notifica incidencia resuelta
+    Gestor-->>Cliente: Informa de la resolución

@@ -11,7 +11,7 @@
 1. Desde el portal, el cliente envía las cantidades solicitadas y la forma de pago.
 2. El portal solicita al sistema central el registro del pedido; el sistema calcula la tarifa y el importe total.
 3. El sistema devuelve al cliente el comprobante y la información de seguimiento.
-4. Si el pedido se recibe desde la oficina, el gestor administrador lo introduce en el panel web y solicita su registro.
+4. Si el pedido se recibe desde la oficina, el Gestor de Administración y Tráfico lo introduce en el panel web y solicita su registro.
 5. El sistema confirma el alta del pedido y lo deja listo para planificar.
 6. Si es necesario, el gestor lo marca como urgente y el sistema actualiza su prioridad.]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency"/>
