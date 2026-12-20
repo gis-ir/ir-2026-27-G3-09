@@ -14,7 +14,7 @@
     <markdownProperty name="description" category="detail"><![CDATA[El sistema se comportará como se describe en el siguiente caso de uso cuando un Repartidor sufra una avería mecánica o un fallo del sistema de frío de su camión durante la ruta.]]></markdownProperty>
     <markdownProperty name="precondition" category="pre-post"><![CDATA[El Repartidor ha iniciado sesión en la aplicación móvil, tiene una ruta en curso y el GPS del dispositivo está activo.]]></markdownProperty>
     <markdownProperty name="postcondition" category="pre-post"><![CDATA[La incidencia queda registrada con la ubicación del vehículo y la resolución llevada a cabo, y el Mecánico de Flota ha sido notificado.]]></markdownProperty>
-    <enumProperty name="importance" category="priority" tooltip="importance" choices="tbd critical high medium low optional">medium</enumProperty>
+    <enumProperty name="importance" category="priority" tooltip="importance" choices="tbd critical high medium low optional">high</enumProperty>
     <enumProperty name="urgency" category="priority" tooltip="urgency" choices="tbd high medium low">medium</enumProperty>
     <enumProperty name="status" category="priority" tooltip="status" choices="tbd draft awaiting-qa awaiting-validation validated">validated</enumProperty>
     <enumProperty name="stability" category="priority" tooltip="stability" choices="tbd low medium high">medium</enumProperty>

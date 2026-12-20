@@ -35,7 +35,7 @@ sequenceDiagram
         Repartidor->>App: Registra entrega y cobro con tarifa ordinaria
         App->>Sistema: Envía entrega urgente y forma de pago
         Sistema-->>App: Confirma entrega y genera ticket
-        Repartidor-->>Cliente: Entrega ticket por duplicado
+        Repartidor-->>Cliente: Entrega copia del ticket
         Sistema-->>PanelAdmin: Notifica cierre de entrega urgente
         Sistema-->>Portal: Actualiza estado a entregado y albarán
         Sistema-->>App: Restaura navegación de ruta habitual

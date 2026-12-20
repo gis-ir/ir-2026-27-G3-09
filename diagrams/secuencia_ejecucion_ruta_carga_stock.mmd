@@ -21,7 +21,7 @@ sequenceDiagram
             Repartidor->>App: Registra entrega, firma y cobro
             App->>Sistema: Confirma entrega y forma de pago
             Sistema-->>App: Confirma entrega y genera ticket
-            Repartidor-->>Cliente: Entrega ticket por duplicado
+            Repartidor-->>Cliente: Entrega copia del ticket
         else Cliente ausente o local cerrado
             alt Abrirá más tarde
                 Repartidor->>App: Marca cliente cerrado y reintentar al final
