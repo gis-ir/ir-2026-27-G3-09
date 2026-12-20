@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="aIn3VatR6BhM" classes="attribute" acceptedChildren=":Proteus-none" acceptedParents="entity-class association">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[vat_rate]]></stringProperty>
+    <stringProperty name="type" category="general"><![CDATA[Float]]></stringProperty>
+    <markdownProperty name="description" category="detail"><![CDATA[Tipo de IVA aplicado a la factura.]]></markdownProperty>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children/>
+</object>

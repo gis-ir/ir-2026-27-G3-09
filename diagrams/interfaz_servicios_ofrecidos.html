@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es"><meta charset="utf-8"><title>Interfaces de servicio ofrecidas</title>
+<!-- Fuente de assets/interfaz_servicios_ofrecidos.png: abrir en el navegador y capturar a 1087 px de ancho y escala 2 -->
+<style>body{margin:0;padding:20px 27px;width:1033px;background:#f8f9fd;color:#343a40;font-family:"Segoe UI",sans-serif}h1{font-size:14.5px;text-align:center;margin:0 0 30px}
+.g{display:grid;grid-template-columns:repeat(3,333px);gap:22px 17px;align-items:start}section{border:1.5px solid #5f3dc4;background:#fff}header{background:#f3f0ff;border-bottom:1.5px solid #5f3dc4;text-align:center;padding:8px 0 9px}
+header i{display:block;font-size:8.5px}header b{display:block;font-size:11px;color:#5f3dc4;margin-top:5px}pre{font:7.6px/18px "DejaVu Sans Mono",Consolas,monospace;margin:6px 7px 10px}</style>
+<h1>Interfaces de servicio ofrecidas por el Sistema Central</h1><div class="g">
+<section><header><i>«interface» · SRV-001</i><b>IAuthService</b></header><pre>+ login(email: String, credentials: String): Session
++ logout(token: String): void
++ getProfile(token: String): User
++ saveUser(user: User, active: Boolean): User</pre></section>
+<section><header><i>«interface» · SRV-002</i><b>IOrderService</b></header><pre>+ getCatalog(customerId: Id): List&lt;IceType&gt;
++ calculateOrderAmount(customerId: Id, lines: List&lt;OrderLine&gt;): Float
++ placeOrder(customerId: Id, lines: List&lt;OrderLine&gt;,
+    isUrgent: Boolean, paymentMethod: PaymentMethod): Order
++ getOrders(filter: OrderFilter): List&lt;Order&gt;
++ getOrderTracking(orderId: Id): OrderTracking</pre></section>
+<section><header><i>«interface» · SRV-003</i><b>IRouteService</b></header><pre>+ generatePlanningDraft(date: Date): List&lt;Route&gt;
++ publishPlanning(date: Date, routes: List&lt;Route&gt;): void
++ getAssignedRoute(driverId: Id, date: Date): Route
++ confirmLoad(routeId: Id, sacks: List&lt;BatchQuantity&gt;): void
++ startRoute(routeId: Id): void
++ registerDelivery(stopId: Id, lines: List&lt;OrderLine&gt;,
+    paymentMethod: PaymentMethod, signature: Image): Ticket
++ rescheduleStop(stopId: Id, opensLater: Boolean): void</pre></section>
+<section><header><i>«interface» · SRV-004</i><b>IFleetService</b></header><pre>+ sendPosition(vehicleId: Id, coords: GpsCoordinates,
+    timestamp: DateTime): void
++ getVehicleLocations(): List&lt;VehicleLocation&gt;
++ evaluateUrgentOrder(orderId: Id): List&lt;RouteCandidate&gt;
++ assignUrgentStop(orderId: Id, routeId: Id): RouteStop
++ rejectUrgentStop(stopId: Id,
+    reason: String): List&lt;RouteCandidate&gt;
++ closeUrgentOrder(orderId: Id): void</pre></section>
+<section><header><i>«interface» · SRV-005</i><b>IIssueService</b></header><pre>+ reportVehicleIssue(vehicleId: Id, issueType: VehicleIssueType,
+    description: String, coords: GpsCoordinates): VehicleIssue
++ reportFreezerIssue(serialNumber: String, description: String,
+    urgency: String, preferredVisitTime: String): FreezerIssue
++ assignReplacementVehicle(issueId: Id, vehicleId: Id,
+    transferPoint: GpsCoordinates, eta: DateTime): void
++ updateIssueStatus(issueId: Id, status: IssueStatus,
+    diagnosis: String): Issue
++ getIssues(filter: IssueFilter): List&lt;Issue&gt;</pre></section>
+<section><header><i>«interface» · SRV-006</i><b>IFreezerService</b></header><pre>+ registerFreezer(serialNumber: String, type: FreezerType): Freezer
++ assignFreezer(serialNumber: String, customerId: Id,
+    tariff: Float): AssignmentContract
++ confirmInstallation(serialNumber: String, driverId: Id): void
++ withdrawFreezer(serialNumber: String, reason: String): void
++ getFreezers(filter: FreezerFilter): List&lt;Freezer&gt;
++ getConsumptionAlerts(): List&lt;ConsumptionAlert&gt;</pre></section>
+<section><header><i>«interface» · SRV-007</i><b>IInventoryService</b></header><pre>+ registerIceBatch(iceTypeId: Id, coldRoomId: Id,
+    sackQuantity: Integer, manufacturingDate: Date): IceBatch
++ getStock(): List&lt;IceBatch&gt;
++ getColdRooms(): List&lt;ColdRoom&gt;
++ requestReload(routeId: Id, sacks: List&lt;BatchQuantity&gt;): void
++ transferStock(batchId: Id, destinationRoomId: Id,
+    sentSacks: Integer, acceptedSacks: Integer): IceBatch</pre></section>
+<section><header><i>«interface» · SRV-008</i><b>IBillingService</b></header><pre>+ calculateCashClosing(driverId: Id, date: Date): DigitalCashClosing
++ submitCashCount(closingId: Id, countedCash: Float,
+    remainingStock: Integer, reason: String): DigitalCashClosing
++ validateSettlement(closingId: Id): void
++ rejectSettlement(closingId: Id, observation: String): void
++ issueMonthlyInvoice(customerId: Id, month: Date): Invoice
++ getInvoices(customerId: Id, from: Date, to: Date): List&lt;Invoice&gt;
++ syncWithERP(from: Date, to: Date): SyncResult</pre></section>
+<section><header><i>«interface» · SRV-009</i><b>IDataExchangeService</b></header><pre>+ importCensus(file: File, kind: CensusKind): ImportReport
++ exportSettlements(from: Date, to: Date, format: FileFormat): File
++ exportInvoices(from: Date, to: Date, format: FileFormat): File
++ exportStock(format: FileFormat): File</pre></section>
+</div></html>

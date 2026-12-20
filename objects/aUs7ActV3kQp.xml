@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="aUs7ActV3kQp" classes="attribute" acceptedChildren=":Proteus-none" acceptedParents="entity-class association">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[is_active]]></stringProperty>
+    <stringProperty name="type" category="general"><![CDATA[Boolean]]></stringProperty>
+    <markdownProperty name="description" category="detail"><![CDATA[Indica si el usuario puede acceder al sistema; el gestor lo desactiva cuando deja de usarlo (RQF-032).]]></markdownProperty>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children/>
+</object>

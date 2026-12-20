@@ -8,7 +8,7 @@
     <traceProperty name="sources" category="general" acceptedTargets="stakeholder" traceType=":Proteus-information-source"/>
     <markdownProperty name="text" category="detail"><![CDATA[**Descripción:** Recibe la posición GPS de los camiones, ofrece su ubicación en tiempo real y da soporte al rebalanceo dinámico de rutas ante pedidos urgentes.
 
-**Subsistema:** SUBS-002 Gestión logística, distribución e incidencias. **Consumidores:** App del Repartidor (envío de posiciones) y Panel Web Centralizado.
+**Subsistema:** SUBS-002 Gestión logística, distribución e incidencias. **Consumidores:** App del Repartidor (envío de posiciones y rechazo de paradas urgentes) y Panel Web Centralizado.
 
 **Operaciones:**
 
@@ -16,6 +16,7 @@
 - `getVehicleLocations(): List<VehicleLocation>` — Devuelve la última posición conocida de cada vehículo activo junto con su carga restante y el progreso de su ruta (RQF-009).
 - `evaluateUrgentOrder(orderId): List<RouteCandidate>` — Evalúa la viabilidad de un pedido urgente y devuelve las rutas candidatas ordenadas según proximidad, stock a bordo y prioridad del cliente, para que el gestor confirme la propuesta o elija otra (RQF-006, REGN-011, REGN-012).
 - `assignUrgentStop(orderId, routeId): RouteStop` — Inserta la parada urgente en la ruta confirmada por el gestor, recalcula el orden de las paradas y avisa al repartidor mediante una notificación *push* (SC-004) (RQF-007).
+- `rejectUrgentStop(stopId, reason): List<RouteCandidate>` — Registra que el repartidor rechaza la parada urgente y el motivo, la saca de su ruta y devuelve al gestor una nueva propuesta con los demás repartidores (CU-002).
 - `closeUrgentOrder(orderId): void` — Informa a la oficina del cierre de la orden urgente una vez entregada (RQF-008).
 
 **Requisitos relacionados:** CU-002, RQF-006, RQF-007, RQF-008, RQF-009, RQG-018, REST-004.]]></markdownProperty>

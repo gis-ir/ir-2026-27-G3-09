@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="vOs1Pending1" classes="enum-value" acceptedChildren=":Proteus-none" acceptedParents="enumeration">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[PENDING]]></stringProperty>
+    <markdownProperty name="description" category="detail"><![CDATA[Pendiente de planificar: no está en ninguna ruta publicada o su parada se ha retirado (`REMOVED`).]]></markdownProperty>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children/>
+</object>

@@ -11,7 +11,7 @@
 | Requisito de información | Datos sin reflejo en el modelo |
 |---|---|
 | RQI-001 Clientes | repartidorHabitual: es derivado, se obtiene de las rutas en las que se han entregado los pedidos del cliente |
-| RQI-005 Pedidos | importe y subtotal de cada línea: son derivados, se calculan a partir de los sacos y del `unit_price` de cada línea |
+| RQI-005 Pedidos | subtotal de cada línea: es derivado, se calcula multiplicando sus sacos por su `unit_price` |
 
 El resto de los requisitos de información quedan cubiertos por completo. Los datos derivados aparecen en el modelo como atributos precedidos de «/» o se obtienen de sus asociaciones, como el repartidor asignado a un pedido (por su parada y su ruta) o el estado de validación de un cierre (por la asociación `validates`).]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency"/>

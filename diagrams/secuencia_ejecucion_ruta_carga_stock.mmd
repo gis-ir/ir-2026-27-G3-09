@@ -6,7 +6,7 @@ sequenceDiagram
     participant PanelAdmin as Panel Web (Admin)
     actor Gestor as Gestor Administrador
 
-    Repartidor->>App: Inicia recorrido e indica kilometraje inicial
+    Repartidor->>App: Inicia recorrido
     App->>Sistema: Solicita inicio de ruta
     Sistema->>Sistema: Marca vehículo en ruta y optimiza orden de paradas
     Sistema-->>App: Confirma ruta iniciada
@@ -38,7 +38,7 @@ sequenceDiagram
         end
     end
 
-    Repartidor->>App: Finaliza ruta e indica kilometraje final
+    Repartidor->>App: Finaliza ruta
     App->>Sistema: Registra finalización de ruta
     Sistema->>Sistema: Marca ruta completada y genera resumen
     Sistema-->>App: Muestra resumen de ruta completada

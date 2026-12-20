@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="aOr1Numb5HdZ" classes="attribute" acceptedChildren=":Proteus-none" acceptedParents="entity-class association">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[order_number]]></stringProperty>
+    <stringProperty name="type" category="general"><![CDATA[String]]></stringProperty>
+    <markdownProperty name="description" category="detail"><![CDATA[Número de pedido; identificador natural que el cliente usa para hacer el seguimiento. Es el `orderId` que reciben las operaciones de los servicios.]]></markdownProperty>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children/>
+</object>

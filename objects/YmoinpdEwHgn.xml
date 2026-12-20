@@ -8,12 +8,12 @@
     <traceProperty name="sources" category="general" acceptedTargets="stakeholder" traceType=":Proteus-information-source"/>
     <markdownProperty name="text" category="detail"><![CDATA[**Ejecución y seguimiento de ruta.** El diagrama muestra el desarrollo del recorrido habitual en carretera y el tratamiento de incidencias en parada:
 
-1. El repartidor inicia el recorrido en la aplicación móvil indicando el kilometraje inicial del vehículo.
+1. El repartidor inicia el recorrido en la aplicación móvil.
 2. El sistema central marca el vehículo en ruta, optimiza el orden de las paradas y confirma el inicio de la ruta.
 3. Para cada parada asignada, el repartidor abre la parada en la aplicación y el sistema la activa en curso.
 4. Si el cliente está disponible en el local, el repartidor entrega los sacos de hielo, recoge la firma de recepción, registra la entrega y el cobro, y entrega el ticket por duplicado.
 5. Si el cliente está ausente o el local está cerrado, el repartidor lo indica en la aplicación (RQF-023): si el cliente abrirá más tarde, el sistema pasa la parada al final de la ruta y recalcula el orden; si no abre ese día, la saca de la ruta, deja el pedido pendiente y avisa al Gestor de Administración y Tráfico para que lo planifique otro día.
-6. Al completar las paradas, el repartidor finaliza la ruta indicando el kilometraje final; el sistema marca la ruta completada y muestra el resumen tanto al repartidor como al Gestor de Administración y Tráfico en el panel web.]]></markdownProperty>
+6. Al completar las paradas, el repartidor finaliza la ruta; el sistema marca la ruta completada y muestra el resumen tanto al repartidor como al Gestor de Administración y Tráfico en el panel web.]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency"/>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>

@@ -16,8 +16,9 @@
 - `getStock(): List<IceBatch>` — Devuelve las existencias por tipo de hielo, ordenadas de más antiguo a más reciente para que los lotes más antiguos salgan primero (REGN-015, RQF-030).
 - `getColdRooms(): List<ColdRoom>` — Devuelve las cámaras frigoríficas con su ocupación.
 - `requestReload(routeId, sacks): void` — Registra una petición de recarga de un repartidor en ruta y avisa a la oficina y al personal de fábrica (RQF-022).
+- `transferStock(batchId, destinationRoomId, sentSacks, acceptedSacks): IceBatch` — Registra el traslado de sacos de un lote a una cámara de otra sede: descuenta los enviados del lote de origen y crea en la cámara de destino un lote con los aceptados en la recepción (RQF-033).
 
-**Requisitos relacionados:** CU-001, RQF-002, RQF-022, RQF-029, RQF-030, REGN-015.]]></markdownProperty>
+**Requisitos relacionados:** CU-001, RQF-002, RQF-022, RQF-029, RQF-030, RQF-033, REGN-015.]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency">
       <trace target="WjVcy4gWYGej" traceType=":Proteus-dependency"/>
       <trace target="7zSbywsjbyTA" traceType=":Proteus-dependency"/>
@@ -26,6 +27,7 @@
       <trace target="AAA5Kinbewvd" traceType=":Proteus-dependency"/>
       <trace target="M6PY8c2ija3X" traceType=":Proteus-dependency"/>
       <trace target="c3tEyS4jiUrh" traceType=":Proteus-dependency"/>
+      <trace target="tR7sLd4KqWm2" traceType=":Proteus-dependency"/>
     </traceProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
